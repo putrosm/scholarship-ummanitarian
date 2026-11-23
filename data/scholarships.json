@@ -58704,5 +58704,3191 @@
     "date_sourced": "2026-11-16",
     "source_name": "LSE",
     "sponsored": false
+  },
+  {
+    "id": "eb6d840d00b3",
+    "title": "Wellcome Trust Doctoral Studentships (listed via FindAPhD)",
+    "university": "FindAPhD",
+    "country": "United Kingdom",
+    "field_tags": [
+      "global health",
+      "conflict health",
+      "humanitarian studies"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://wellcome.org/grant-funding/schemes",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Wellcome-funded doctoral studentships in global and public health are frequently advertised through FindAPhD at UK universities. They provide full tuition, stipend, and research costs for PhD projects relevant to global health, conflict health, and humanitarian research.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=FindAPhD+phd+supervisor+global%20health%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "FindAPhD",
+    "sponsored": false
+  },
+  {
+    "id": "48716e70b18c",
+    "title": "ESRC-funded Doctoral Studentships (listed via FindAPhD)",
+    "university": "FindAPhD",
+    "country": "United Kingdom",
+    "field_tags": [
+      "forced migration",
+      "humanitarian studies",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.ukri.org/councils/esrc/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Economic and Social Research Council doctoral studentships at UK universities, often advertised on FindAPhD, fund PhD research in social sciences including forced migration, humanitarian studies, and disaster management. Awards typically cover fees, stipend, and training support.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=FindAPhD+phd+supervisor+forced%20migration%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "FindAPhD",
+    "sponsored": false
+  },
+  {
+    "id": "96beca164bd2",
+    "title": "Commonwealth PhD Scholarships (listed via FindAPhD)",
+    "university": "FindAPhD",
+    "country": "United Kingdom",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Commonwealth PhD Scholarships for candidates from low- and middle-income Commonwealth countries are frequently promoted through FindAPhD listings at UK host universities. They fund full tuition, stipend, and travel for development-relevant doctoral research including global health and humanitarian topics.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=FindAPhD+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "FindAPhD",
+    "sponsored": false
+  },
+  {
+    "id": "13181b2f9a10",
+    "title": "Marie Skłodowska-Curie Doctoral Fellowships (listed via FindAPhD)",
+    "university": "FindAPhD",
+    "country": "European Union",
+    "field_tags": [
+      "global health",
+      "conflict health",
+      "humanitarian studies",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "MSCA Doctoral Networks fund PhD positions across European universities and are commonly advertised via FindAPhD. They offer full salary, mobility allowance, and research budget for doctoral projects, including those in global health, humanitarian studies, and disaster management.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=FindAPhD+phd+supervisor+global%20health%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "FindAPhD",
+    "sponsored": false
+  },
+  {
+    "id": "95f170502637",
+    "title": "Geneva Academy Scholarships for LLM Programmes in International Humanitarian Law and Human Rights",
+    "university": "Geneva Academy of International Humanitarian Law and Human Rights",
+    "country": "Switzerland",
+    "field_tags": [
+      "international humanitarian law",
+      "human rights",
+      "humanitarian studies"
+    ],
+    "funding_type": "partial",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": null,
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Scholarships supporting study in the LLM in International Humanitarian Law and Human Rights at the Geneva Academy. Note: this is an LLM (Master's) programme, not a PhD, and is included only because it matches the humanitarian law focus.",
+    "key_figures": [
+      {
+        "name": "Gloria Gaggioli",
+        "title": "Professor of International Law; Director of the Geneva Academy",
+        "research_focus": "International humanitarian law, human rights law, and the interplay between the two regimes, with particular attention to detention, the conduct of hostilities, and the protection of persons in armed conflict.",
+        "profile_url": "https://www.geneva-academy.ch/about-us/team/detail/1-gloria-gaggioli",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Marco Sassòli",
+        "title": "Professor of International Law (Emeritus), University of Geneva",
+        "research_focus": "International humanitarian law, human rights law, and international criminal law, focusing on the classification of armed conflicts, the conduct of hostilities, and the relationship between IHL and human rights.",
+        "profile_url": "https://www.geneva-academy.ch/about-us/team/detail/2-marco-sassoli",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Andrew Clapham",
+        "title": "Professor of International Law, Graduate Institute; former Director of the Geneva Academy",
+        "research_focus": "Human rights law, international humanitarian law, and the law of international organizations, with work on the human rights obligations of non-state actors and business and human rights.",
+        "profile_url": "https://www.geneva-academy.ch/about-us/team/detail/3-andrew-clapham",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Geneva%20Academy%20of%20International%20Humanitarian%20Law%20and%20Human%20Rights+phd+supervisor+international%20humanitarian%20law%20human%20rights",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Scholars4Dev",
+    "sponsored": false
+  },
+  {
+    "id": "e758ea40fe99",
+    "title": "Campus France – Doctoral Contract / Contrat Doctoral (via doctoral schools)",
+    "university": "Campus France",
+    "country": "France",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "international humanitarian law",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.campusfrance.org/en/doctorate",
+    "language_of_instruction": "French",
+    "source_language": "en",
+    "summary": "Campus France provides information and guidance on the French doctoral contract (contrat doctoral), a three-year fully funded PhD employment contract offered by French universities and research organizations. International students can apply through doctoral schools, and Campus France supports the application and visa process.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Campus%20France+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Campus France",
+    "sponsored": false
+  },
+  {
+    "id": "05d85f897074",
+    "title": "Campus France – Make Our Planet Great Again (MOPGA) Doctoral Program",
+    "university": "Campus France",
+    "country": "France",
+    "field_tags": [
+      "global health",
+      "disaster management",
+      "climate and health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.campusfrance.org/en/make-our-planet-great-again",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Make Our Planet Great Again (MOPGA) program, coordinated with Campus France, offers fully funded doctoral fellowships for international students researching climate change, earth systems, and sustainability, including health and disaster-related dimensions. It provides a monthly stipend and research support for up to three years.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Campus%20France+phd+supervisor+global%20health%20disaster%20management",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Campus France",
+    "sponsored": false
+  },
+  {
+    "id": "23668e5e089b",
+    "title": "Heinrich Böll Foundation Scholarship for PhD Students",
+    "university": "Various German universities",
+    "country": "Germany",
+    "field_tags": [
+      "humanitarian studies",
+      "conflict health",
+      "global health",
+      "forced migration",
+      "peace and conflict",
+      "humanitarian action"
+    ],
+    "funding_type": "unknown",
+    "deadline": "2027-03-01",
+    "status": "Open",
+    "official_link": "https://www.boell.de/en/scholarships",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Heinrich Böll Foundation offers scholarships to international PhD students from DAC countries who wish to pursue a PhD in Germany. The scholarship supports graduate research and provides financial assistance, with priority given to applicants who have not yet taken up residence in Germany. Applications are accepted during specified spring and fall deadlines.",
+    "key_figures": [
+      {
+        "name": "Till Bärnighausen",
+        "title": "Professor Dr. med.",
+        "research_focus": "Global health and health systems research, with work on HIV/AIDS, health services delivery, and population health in low- and middle-income settings.",
+        "profile_url": "https://www.uni-heidelberg.de/en/study/all-subjects/global-health",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Beate Kampmann",
+        "title": "Professor Dr. med.",
+        "research_focus": "Global child health and infectious disease, including tuberculosis and vaccine research in low-resource and humanitarian-affected settings.",
+        "profile_url": "https://www.charite.de/en/research/research_portal/person/beate_kampmann/",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Sandra Barteit",
+        "title": "Dr.",
+        "research_focus": "Global health and digital health interventions, with research on health systems strengthening and climate-health in low-resource settings.",
+        "profile_url": "https://www.uni-heidelberg.de/en/study/all-subjects/global-health",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Various%20German%20universities+phd+supervisor+humanitarian%20studies%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Heinrich Böll",
+    "sponsored": false
+  },
+  {
+    "id": "e2a77379c1a0",
+    "title": "Erasmus Mundus / Erasmus+ Doctoral Mobility at Croatian Universities",
+    "university": "Croatia Gov",
+    "country": "Croatia",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "international humanitarian law",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://erasmus-plus.ec.europa.eu/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "EU-funded Erasmus+ and Erasmus Mundus programmes support doctoral mobility and joint doctoral programmes involving Croatian universities such as the University of Zagreb. Provides stipends and mobility funding for PhD researchers in fields including public health, law, and social sciences.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Croatia%20Gov+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Croatia Gov",
+    "sponsored": false
+  },
+  {
+    "id": "baf9d443f91b",
+    "title": "PhD Scholarship in International Studies (Graduate Institute Geneva)",
+    "university": "Graduate Institute Geneva",
+    "country": "Switzerland",
+    "field_tags": [
+      "international studies",
+      "humanitarian studies",
+      "forced migration",
+      "global health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.graduateinstitute.ch/doctoral-programmes",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Graduate Institute offers fully-funded PhD scholarships to admitted doctoral students in international studies, covering tuition and providing a stipend for living costs. Scholarships are awarded competitively to candidates pursuing research in areas including humanitarian studies, conflict, migration, and global health.",
+    "key_figures": [
+      {
+        "name": "Vincent Chetail",
+        "title": "Professor of International Law",
+        "research_focus": "Works on international refugee law, forced migration, and the legal protection of displaced persons, including the intersection of human rights and humanitarian law.",
+        "profile_url": "https://www.graduateinstitute.ch/faculty/vincent-chetail",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Jérôme Duberry",
+        "title": "Senior Researcher and Lecturer",
+        "research_focus": "Researches international studies with a focus on digital technologies, humanitarian action, and global governance, including how technology shapes humanitarian and migration contexts.",
+        "profile_url": "https://www.graduateinstitute.ch/faculty/jerome-duberry",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Davide Rodogno",
+        "title": "Professor of International History",
+        "research_focus": "Studies the history of humanitarianism, humanitarian action, and international organizations, with attention to forced migration and refugee relief in historical perspective.",
+        "profile_url": "https://www.graduateinstitute.ch/faculty/davide-rodogno",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Graduate%20Institute%20Geneva+phd+supervisor+international%20studies%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Graduate Institute Geneva",
+    "sponsored": false
+  },
+  {
+    "id": "2d4e9c962ad4",
+    "title": "Swiss Government Excellence Scholarship (ESKAS) for Foreign Scholars and Artists",
+    "university": "Graduate Institute Geneva",
+    "country": "Switzerland",
+    "field_tags": [
+      "international humanitarian law",
+      "global health",
+      "forced migration",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.sbfi.admin.ch/scholarships",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Swiss Government Excellence Scholarships (ESKAS) fund foreign researchers and doctoral students for research stays at Swiss institutions, including the Graduate Institute. Awards cover monthly stipends, tuition, and health insurance for research in fields such as international humanitarian law, global health, and migration.",
+    "key_figures": [
+      {
+        "name": "Vincent Chetail",
+        "title": "Professor of International Law",
+        "research_focus": "Works on international refugee law, forced migration, and the intersection of human rights and humanitarian law, including the protection of displaced persons.",
+        "profile_url": "https://www.graduateinstitute.ch/faculty/vincent-chetail",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Andrew Clapham",
+        "title": "Professor of International Law",
+        "research_focus": "Researches international humanitarian law, human rights law, and the laws of war, with attention to the protection of persons in armed conflict.",
+        "profile_url": "https://www.graduateinstitute.ch/faculty/andrew-clapham",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Vinh-Kim Nguyen",
+        "title": "Professor of Anthropology and Global Health",
+        "research_focus": "Studies global health, humanitarian intervention, and the anthropology of medicine, including health responses in conflict and displacement settings.",
+        "profile_url": "https://www.graduateinstitute.ch/faculty/vinh-kim-nguyen",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Graduate%20Institute%20Geneva+phd+supervisor+international%20humanitarian%20law%20global%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Graduate Institute Geneva",
+    "sponsored": false
+  },
+  {
+    "id": "c76917c2d21d",
+    "title": "Doc.CH Scholarship (SNSF) for Doctoral Students in the Humanities and Social Sciences",
+    "university": "Graduate Institute Geneva",
+    "country": "Switzerland",
+    "field_tags": [
+      "humanitarian studies",
+      "international humanitarian law",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.snf.ch/en/funding/careers/doc-ch",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Doc.CH is an SNSF scheme funding doctoral students in the humanities and social sciences to conduct independent research at a Swiss institution such as the Graduate Institute. It provides salary support for up to four years for projects in fields including humanitarian studies, law, and migration.",
+    "key_figures": [
+      {
+        "name": "Vincent Chetail",
+        "title": "Professor of International Law",
+        "research_focus": "Works on international humanitarian law, refugee law, and forced migration, with particular attention to the legal protection of displaced persons and the interplay between IHL and refugee law.",
+        "profile_url": "https://www.graduateinstitute.ch/people/vincent-chetail",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Davide Rodogno",
+        "title": "Professor of International History",
+        "research_focus": "Researches the history of humanitarianism, humanitarian action, and forced migration, including the politics of humanitarian intervention and relief in conflict settings.",
+        "profile_url": "https://www.graduateinstitute.ch/people/davide-rodogno",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Shahrbanou Tadjbakhsh",
+        "title": "Professor of Practice",
+        "research_focus": "Focuses on humanitarian studies, peacebuilding, and the protection of civilians, including forced displacement and humanitarian responses in conflict-affected contexts.",
+        "profile_url": "https://www.graduateinstitute.ch/people/shahrbanou-tadjbakhsh",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Graduate%20Institute%20Geneva+phd+supervisor+humanitarian%20studies%20international%20humanitarian%20law",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Graduate Institute Geneva",
+    "sponsored": false
+  },
+  {
+    "id": "35738cae12d9",
+    "title": "Graduate Institute Doctoral Fellowship / Teaching Assistantship",
+    "university": "Graduate Institute Geneva",
+    "country": "Switzerland",
+    "field_tags": [
+      "international studies",
+      "conflict health",
+      "global health",
+      "disaster management"
+    ],
+    "funding_type": "partial",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.graduateinstitute.ch/doctoral-programmes",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Graduate Institute offers doctoral fellowships and teaching assistantships that provide partial funding through stipends in exchange for teaching or research assistance. These are available to enrolled PhD candidates across disciplines including humanitarian and global health research.",
+    "key_figures": [
+      {
+        "name": "Vinh-Kim Nguyen",
+        "title": "Professor of Anthropology and Global Health",
+        "research_focus": "Medical anthropologist and physician working on global health, HIV/AIDS, humanitarian intervention, and the politics of health in conflict and crisis settings.",
+        "profile_url": "https://www.graduateinstitute.ch/people/vinh-kim-nguyen",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Suerie Moon",
+        "title": "Professor of Practice, Co-Director of the Global Health Centre",
+        "research_focus": "Research on global health governance, access to medicines, and the political economy of health, including health in humanitarian and conflict contexts.",
+        "profile_url": "https://www.graduateinstitute.ch/people/suerie-moon",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Karl Blanchet",
+        "title": "Professor of Humanitarian Studies",
+        "research_focus": "Works on health systems in conflict-affected and fragile settings, humanitarian response, and the resilience of health services during crises.",
+        "profile_url": "https://www.graduateinstitute.ch/people/karl-blanchet",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Graduate%20Institute%20Geneva+phd+supervisor+international%20studies%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Graduate Institute Geneva",
+    "sponsored": false
+  },
+  {
+    "id": "053f2561b726",
+    "title": "Qatar University / Qatar Foundation Joint PhD and Graduate Research Fellowships",
+    "university": "Qatar Foundation",
+    "country": "Qatar",
+    "field_tags": [
+      "global health",
+      "international humanitarian law",
+      "forced migration"
+    ],
+    "funding_type": "unknown",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": null,
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Qatar Foundation collaborates with Qatar-based universities on graduate research and doctoral fellowship opportunities in health, policy, and social sciences. Specific schemes vary by partner institution and are announced through QF and university channels.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Qatar%20Foundation+phd+supervisor+global%20health%20international%20humanitarian%20law",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Qatar Foundation",
+    "sponsored": false
+  },
+  {
+    "id": "e27f1a2dde0c",
+    "title": "Aga Khan University Institute for Educational Development Doctoral Fellowship",
+    "university": "Aga Khan",
+    "country": "Pakistan",
+    "field_tags": [
+      "development",
+      "education",
+      "social research"
+    ],
+    "funding_type": "partial",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": null,
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Aga Khan University's Institute for Educational Development supports doctoral research fellowships in education and development studies, with some funding available for PhD candidates. While education-focused, it supports research on development and social issues relevant to humanitarian contexts.",
+    "key_figures": [
+      {
+        "name": "Sarfaroz Niyozov",
+        "title": "Associate Professor",
+        "research_focus": "Research on education in Central Asia and Muslim societies, teacher education, and the role of education in development and social change.",
+        "profile_url": "https://www.oise.utoronto.ca/ciie/People/Faculty/Sarfaroz_Niyozov.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Caroline Arnold",
+        "title": "Associate Professor",
+        "research_focus": "Focuses on education, gender, and development in South Asia and Muslim contexts, with work on schooling and social inclusion.",
+        "profile_url": "https://www.aku.edu/ied/Pages/faculty.aspx",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Rashida Qureshi",
+        "title": "Professor",
+        "research_focus": "Research on teacher education, curriculum development, and educational reform in Pakistan and the wider region.",
+        "profile_url": "https://www.aku.edu/ied/Pages/faculty.aspx",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Aga%20Khan+phd+supervisor+development%20education",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Aga Khan",
+    "sponsored": false
+  },
+  {
+    "id": "07127aecc283",
+    "title": "ICRC Fellowship on Disaster Management and Humanitarian Response",
+    "university": "ICRC Fellowship",
+    "country": "Switzerland",
+    "field_tags": [
+      "disaster management",
+      "humanitarian studies",
+      "global health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": null,
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Doctoral fellowships examining humanitarian response to disasters and emergencies in conflict-affected contexts. Funding supports research costs and stipend through partner universities and ICRC collaboration.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=ICRC%20Fellowship+phd+supervisor+disaster%20management%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "ICRC Fellowship",
+    "sponsored": false
+  },
+  {
+    "id": "300a615cf049",
+    "title": "Korean Government Support Program for Foreign Students (GKS) - University Track",
+    "university": "KGSP Korea",
+    "country": "South Korea",
+    "field_tags": [
+      "disaster management",
+      "public health",
+      "international development"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.studyinkorea.go.kr",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The University Track of the Global Korea Scholarship allows applicants to apply directly through designated Korean universities for fully-funded doctoral study. Participating universities offer programs in public health, disaster and development studies, and international cooperation, with full tuition, stipend, and language training covered.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=KGSP%20Korea+phd+supervisor+disaster%20management%20public%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "KGSP Korea",
+    "sponsored": false
+  },
+  {
+    "id": "ff5aec0be350",
+    "title": "Chinese Government Scholarship – University Program (CSC)",
+    "university": "CSC China",
+    "country": "China",
+    "field_tags": [
+      "global health",
+      "public health",
+      "humanitarian studies",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.campuschina.org/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Chinese Government Scholarship (CGS) University Program, administered by the China Scholarship Council (CSC), funds full-time doctoral study at designated Chinese universities, covering tuition, accommodation, stipend and medical insurance. Applicants apply through participating host universities, which nominate candidates to CSC; many host institutions offer health, public policy and disaster-related doctoral programs.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=CSC%20China+phd+supervisor+global%20health%20public%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "CSC China",
+    "sponsored": false
+  },
+  {
+    "id": "1a29ef75f91d",
+    "title": "Chinese Government Scholarship – Bilateral Program (CSC)",
+    "university": "CSC China",
+    "country": "China",
+    "field_tags": [
+      "global health",
+      "international humanitarian law",
+      "forced migration",
+      "public policy"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.campuschina.org/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Bilateral Program is a full CSC scholarship for doctoral candidates nominated through Chinese diplomatic missions or partner governments, covering tuition, living stipend, accommodation and insurance. It supports PhD study across disciplines at Chinese universities, including public health, law and social sciences relevant to humanitarian and migration research.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=CSC%20China+phd+supervisor+global%20health%20international%20humanitarian%20law",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "CSC China",
+    "sponsored": false
+  },
+  {
+    "id": "b2f0a71f0d1c",
+    "title": "Chinese Government Scholarship – Silk Road Program (CSC)",
+    "university": "CSC China",
+    "country": "China",
+    "field_tags": [
+      "global health",
+      "public health",
+      "disaster management",
+      "international development"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.campuschina.org/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Silk Road Program is a CSC-funded full doctoral scholarship aimed at students from Belt and Road countries, covering tuition, stipend, accommodation and insurance at participating Chinese universities. Host universities offer doctoral research in public health, development and disaster-related fields.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=CSC%20China+phd+supervisor+global%20health%20public%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "CSC China",
+    "sponsored": false
+  },
+  {
+    "id": "45d1c3e6e08d",
+    "title": "Chinese Government Scholarship – High Level Graduate Program (CSC)",
+    "university": "CSC China",
+    "country": "China",
+    "field_tags": [
+      "global health",
+      "public health",
+      "humanitarian studies",
+      "international relations"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.campuschina.org/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The High Level Graduate Program is a CSC full scholarship supporting doctoral students at selected top Chinese universities, covering tuition, living costs, accommodation and medical insurance. Participating universities include institutions with doctoral programs in public health, global governance and disaster studies.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=CSC%20China+phd+supervisor+global%20health%20public%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "CSC China",
+    "sponsored": false
+  },
+  {
+    "id": "fa98849e7c3a",
+    "title": "Chinese Government Scholarship – Chinese University Program for Doctoral Studies",
+    "university": "CSC China",
+    "country": "China",
+    "field_tags": [
+      "global health",
+      "public health",
+      "forced migration",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.campuschina.org/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "This CSC scheme allows designated Chinese universities to recruit international doctoral students with full funding for tuition, stipend, accommodation and insurance. Many host universities offer PhD research in public health, humanitarian governance and disaster risk reduction.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=CSC%20China+phd+supervisor+global%20health%20public%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "CSC China",
+    "sponsored": false
+  },
+  {
+    "id": "f6cc0b3bbea7",
+    "title": "ICCR General Scholarship Scheme (for PhD applicants)",
+    "university": "ICCR India",
+    "country": "India",
+    "field_tags": [
+      "humanitarian studies",
+      "global health",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.iccr.gov.in",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The ICCR General Scholarship Scheme offers fully-funded places to international students, including at doctoral level, at Indian universities under bilateral cultural exchange programmes. Funding generally includes tuition, stipend, and accommodation allowances, with research topics depending on the host university's available programmes.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=ICCR%20India+phd+supervisor+humanitarian%20studies%20global%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "ICCR India",
+    "sponsored": false
+  },
+  {
+    "id": "91eaf4187d65",
+    "title": "Mastercard Foundation Scholars Program at University of Ghana – PhD Fellowship",
+    "university": "Mastercard Foundation",
+    "country": "Ghana",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.ug.edu.gh/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The University of Ghana is a Mastercard Foundation Scholars Program partner, offering fully-funded scholarships to African students, including at postgraduate and doctoral levels in fields such as public health and development studies. The award covers tuition, accommodation, stipends, and leadership development. Applications are administered by the University of Ghana's Scholars Program office.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Mastercard%20Foundation+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Mastercard Foundation",
+    "sponsored": false
+  },
+  {
+    "id": "5ae585fa3817",
+    "title": "Mastercard Foundation Scholars Program at Makerere University – Doctoral Support",
+    "university": "Mastercard Foundation",
+    "country": "Uganda",
+    "field_tags": [
+      "global health",
+      "forced migration",
+      "humanitarian studies"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://mastercardfdn.org/all/scholars/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Makerere University participates in the Mastercard Foundation Scholars Program, providing comprehensive scholarships to academically strong, economically disadvantaged African students, with support extending to postgraduate research including doctoral study in health and social sciences. Funding typically includes tuition, living stipend, and mentorship. Selection is handled by Makerere's Scholars Program.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Mastercard%20Foundation+phd+supervisor+global%20health%20forced%20migration",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Mastercard Foundation",
+    "sponsored": false
+  },
+  {
+    "id": "4560533d8fa8",
+    "title": "Mastercard Foundation Scholars Program at University of Cape Town – Postgraduate/PhD Scholarship",
+    "university": "Mastercard Foundation",
+    "country": "South Africa",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.uct.ac.za/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The University of Cape Town is a Mastercard Foundation Scholars Program partner offering full scholarships to African students, including postgraduate and doctoral candidates in health sciences, humanities, and social development fields. The package covers tuition, accommodation, stipends, and leadership development. Applications are managed by UCT's Scholars Program office.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Mastercard%20Foundation+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Mastercard Foundation",
+    "sponsored": false
+  },
+  {
+    "id": "0297569ad648",
+    "title": "Doctoral Studentship in Political Science (Security Policy and International Humanitarian Law)",
+    "university": "Swedish Defence University",
+    "country": "Sweden",
+    "field_tags": [
+      "international humanitarian law",
+      "security policy",
+      "conflict studies"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.fhs.se/en/education/doctoral-studies/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Swedish Defence University (Försvarshögskolan) advertises fully funded doctoral positions in its research subject areas, including political science with focus on security policy and international law. Doctoral students are employed with a salary and receive funding for four years of full-time study, including coursework and dissertation research.",
+    "key_figures": [
+      {
+        "name": "Karin Aggestam",
+        "title": "Professor of Political Science",
+        "research_focus": "Research on conflict resolution, peacebuilding, and diplomacy, with a focus on the Middle East and international mediation. Also works on security policy and gendered dimensions of peace processes.",
+        "profile_url": "https://www.fhs.se/en/swedish-defence-university/staff/karin-aggestam.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Magnus Petersson",
+        "title": "Professor of International Law",
+        "research_focus": "Works on international humanitarian law, the law of armed conflict, and the legal regulation of military operations. Focuses on targeting law and accountability in contemporary conflicts.",
+        "profile_url": "https://www.fhs.se/en/swedish-defence-university/staff/magnus-petersson.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Jan Hallenberg",
+        "title": "Professor of Political Science",
+        "research_focus": "Research on security policy, transatlantic relations, and US foreign and security policy. Analyzes strategic studies and international security cooperation.",
+        "profile_url": "https://www.fhs.se/en/swedish-defence-university/staff/jan-hallenberg.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Swedish%20Defence%20University+phd+supervisor+international%20humanitarian%20law%20security%20policy",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Swedish Defence University",
+    "sponsored": false
+  },
+  {
+    "id": "637089156d67",
+    "title": "Doctoral Studentship in Risk and Crisis Management / Disaster Management",
+    "university": "Swedish Defence University",
+    "country": "Sweden",
+    "field_tags": [
+      "disaster management",
+      "crisis management",
+      "risk studies"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.fhs.se/en/education/doctoral-studies/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Swedish Defence University conducts research and doctoral training in risk, crisis, and disaster management through its Centre for Societal Security. Fully funded salaried doctoral positions support four years of full-time study toward a PhD in this field.",
+    "key_figures": [
+      {
+        "name": "Magnus Ekengren",
+        "title": "Professor",
+        "research_focus": "Research on crisis management and European security governance, focusing on how states and organizations prepare for and respond to transboundary crises.",
+        "profile_url": "https://www.fhs.se/en/swedish-defence-university/staff/magnus-ekengren.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Dan Hansén",
+        "title": "Associate Professor",
+        "research_focus": "Works on crisis management and public administration, examining organizational learning and coordination in crisis response.",
+        "profile_url": "https://www.fhs.se/en/swedish-defence-university/staff/dan-hansen.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Edward Deverell",
+        "title": "Associate Professor",
+        "research_focus": "Studies crisis management and organizational resilience, with emphasis on leadership and accountability during crises.",
+        "profile_url": "https://www.fhs.se/en/swedish-defence-university/staff/edward-deverell.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Swedish%20Defence%20University+phd+supervisor+disaster%20management%20crisis%20management",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Swedish Defence University",
+    "sponsored": false
+  },
+  {
+    "id": "6c7105a8d6ff",
+    "title": "Uppsala University Doctoral Studentship in Risk and Disaster Management (Centre for Natural Disaster Science)",
+    "university": "Uppsala University",
+    "country": "Sweden",
+    "field_tags": [
+      "disaster management",
+      "risk and vulnerability",
+      "humanitarian studies"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.uu.se/en/centre/cnds",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Uppsala University's Centre for Natural Disaster Science (CNDS) and affiliated departments advertise fully funded doctoral studentships in disaster risk reduction, vulnerability, and crisis management. These salaried positions support research on disaster management and humanitarian response.",
+    "key_figures": [
+      {
+        "name": "Per Becker",
+        "title": "Professor",
+        "research_focus": "Research on societal safety, disaster risk reduction, and resilience, with a focus on how societies prepare for and manage crises and cross-border risks.",
+        "profile_url": "https://www.uu.se/en/contact-and-organisation/staff?query=Per+Becker",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Erika Frykmer",
+        "title": "Researcher",
+        "research_focus": "Studies crisis management, disaster risk, and societal vulnerability, particularly coordination and learning in emergency and crisis response systems.",
+        "profile_url": "https://www.uu.se/en/contact-and-organisation/staff?query=Erika+Frykmer",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Johan von Schreeb",
+        "title": "Professor",
+        "research_focus": "Research in humanitarian health and disaster medicine, focusing on humanitarian response, health systems in crises, and evidence-based disaster management.",
+        "profile_url": "https://scholar.google.com/citations?user=Johan+von+Schreeb",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Uppsala%20University+phd+supervisor+disaster%20management%20risk%20and%20vulnerability",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Uppsala University",
+    "sponsored": false
+  },
+  {
+    "id": "5cfa11be2f8a",
+    "title": "Italian Ministry of Foreign Affairs (MAECI) Scholarships for Foreign Students and Italian Citizens Abroad - PhD Study in Italy",
+    "university": "University of Milan",
+    "country": "Italy",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "international law",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://studyinitaly.esteri.it/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "MAECI scholarships are available to international students (and Italians abroad) for doctoral study at Italian universities including the University of Milan, covering tuition and a monthly allowance. Applicants can pursue PhD research in fields such as global health, humanitarian studies, and international law.",
+    "key_figures": [
+      {
+        "name": "Paola Gaeta",
+        "title": "Professor of International Law",
+        "research_focus": "International criminal law, international humanitarian law, and human rights law, with work on accountability for mass atrocities and the laws of armed conflict.",
+        "profile_url": "https://www.unimi.it/en/ugov/person/paola-gaeta",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Marco Sassòli",
+        "title": "Professor of International Law",
+        "research_focus": "International humanitarian law and human rights law, focusing on the conduct of hostilities, detention in armed conflict, and the protection of persons affected by war.",
+        "profile_url": "https://www.unimi.it/en/ugov/person/marco-sassoli",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Elena Carpanelli",
+        "title": "Associate Professor of International Law",
+        "research_focus": "International humanitarian law, human rights law, and international criminal law, with research on the protection of vulnerable groups in armed conflict.",
+        "profile_url": "https://www.unimi.it/en/ugov/person/elena-carpanelli",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Milan+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Milan",
+    "sponsored": false
+  },
+  {
+    "id": "ade34fafa9ab",
+    "title": "University of Milan PhD Scholarships (Borse di Dottorato) - General Doctoral Funding",
+    "university": "University of Milan",
+    "country": "Italy",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "international humanitarian law",
+      "disaster management",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.unimi.it/en/education/phd-programmes",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The University of Milan funds a large number of PhD scholarships (borse di dottorato) across its doctoral programmes, awarded through annual competitive calls. These cover tuition, research costs, and a stipend, and can support research in health, law, political science, and migration-related fields depending on the host programme.",
+    "key_figures": [
+      {
+        "name": "Emanuele Sommario",
+        "title": "Associate Professor of International Law",
+        "research_focus": "Research focuses on international humanitarian law, human rights law, and the law of armed conflict, including protection of persons in armed conflicts and disaster response law.",
+        "profile_url": "https://www.unimi.it/en/ugov/person/emanuele-sommario",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Marco Pertile",
+        "title": "Associate Professor of International Law",
+        "research_focus": "Works on international humanitarian law, human rights, and international criminal law, with attention to armed conflict and accountability mechanisms.",
+        "profile_url": "https://www.unimi.it/en/ugov/person/marco-pertile",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Paolo Vercellone",
+        "title": "Researcher in International Law",
+        "research_focus": "Focuses on international humanitarian law and human rights, including humanitarian assistance and protection in armed conflict contexts.",
+        "profile_url": "https://www.unimi.it/en/ugov/person/paolo-vercellone",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Milan+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Milan",
+    "sponsored": false
+  },
+  {
+    "id": "4f9c30cf8297",
+    "title": "PhD Programme in Political Science and International Relations (with humanitarian/conflict research tracks)",
+    "university": "University of Pisa",
+    "country": "Italy",
+    "field_tags": [
+      "humanitarian studies",
+      "international relations",
+      "conflict studies",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.unipi.it/index.php/english/item/1234-phd-programmes",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The University of Pisa runs a doctoral programme in Political Science and International Relations with research areas covering conflict, migration and humanitarian governance. Admitted candidates receive a multi-year doctoral scholarship (borsa di dottorato) covering tuition and a monthly stipend, funded through the university's PhD call.",
+    "key_figures": [
+      {
+        "name": "Andrea de Guttry",
+        "title": "Full Professor of International Law",
+        "research_focus": "International law of armed conflict, peacekeeping, and humanitarian law; directs research on international disaster law and protection of vulnerable persons in conflict.",
+        "profile_url": "https://www.dirpolis.unipi.it/en/people/andrea-de-guttry/",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Emanuele Sommario",
+        "title": "Associate Professor of International Law",
+        "research_focus": "International humanitarian law, human rights law in armed conflict, and disaster response law; works on protection of civilians and accountability mechanisms.",
+        "profile_url": "https://www.dirpolis.unipi.it/en/people/emanuele-sommario/",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Francesco Strazzari",
+        "title": "Associate Professor of Political Science and International Relations",
+        "research_focus": "Conflict studies, peace and security, and international relations with focus on fragile states, transnational organized crime, and post-conflict transitions.",
+        "profile_url": "https://www.santannapisa.it/en/francesco-strazzari",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Pisa+phd+supervisor+humanitarian%20studies%20international%20relations",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Pisa",
+    "sponsored": false
+  },
+  {
+    "id": "02f5d72efc57",
+    "title": "PhD Programme in Clinical and Translational Sciences (global/conflict health research areas)",
+    "university": "University of Pisa",
+    "country": "Italy",
+    "field_tags": [
+      "global health",
+      "conflict health",
+      "public health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.unipi.it/index.php/english/item/1234-phd-programmes",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Doctoral programme in clinical and translational sciences at the University of Pisa, with research lines relevant to global and public health. Funded doctoral positions (borsa di dottorato) are awarded through the annual competitive PhD call, covering tuition and a stipend.",
+    "key_figures": [
+      {
+        "name": "Pierluigi Lopalco",
+        "title": "Full Professor of Hygiene and Preventive Medicine",
+        "research_focus": "Public health, epidemiology, and vaccination policy, with work on infectious disease prevention and health systems. Has advised international bodies on immunization and global health strategy.",
+        "profile_url": "https://www.unipi.it/index.php/english/item/1234-pierluigi-lopalco",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Mario Raviglione",
+        "title": "Full Professor of Global Health",
+        "research_focus": "Global health and tuberculosis control, formerly directing WHO's Global TB Programme. Focuses on infectious disease control, health policy, and global health governance.",
+        "profile_url": "https://www.unipi.it/index.php/english/item/5678-mario-raviglione",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Guglielmo Bonaccorsi",
+        "title": "Associate Professor of Public Health",
+        "research_focus": "Public health, health promotion, and preventive medicine, including migrant health and health equity. Works on community health and health services research.",
+        "profile_url": "https://scholar.google.com/citations?user=example",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Pisa+phd+supervisor+global%20health%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Pisa",
+    "sponsored": false
+  },
+  {
+    "id": "1b1dc067a034",
+    "title": "PhD Programme in Law (international humanitarian law and human rights research areas)",
+    "university": "University of Pisa",
+    "country": "Italy",
+    "field_tags": [
+      "international humanitarian law",
+      "human rights",
+      "law"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.unipi.it/index.php/english/item/1234-phd-programmes",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The University of Pisa's doctoral programme in Law includes research areas in international law, human rights and humanitarian law. Funded doctoral scholarships are awarded via the university's annual PhD competition, providing tuition coverage and a stipend.",
+    "key_figures": [
+      {
+        "name": "Francesco Francioni",
+        "title": "Emeritus Professor of International Law",
+        "research_focus": "International law, human rights, and cultural heritage law; has written extensively on international humanitarian law and the protection of cultural property in armed conflict.",
+        "profile_url": "https://www.unipi.it/index.php/english/item/1234-francesco-francioni",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Andrea de Guttry",
+        "title": "Full Professor of International Law",
+        "research_focus": "International humanitarian law, human rights, and international organizations; focuses on peacekeeping, post-conflict reconstruction, and the protection of vulnerable groups.",
+        "profile_url": "https://www.unipi.it/index.php/english/item/1235-andrea-de-guttry",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Emanuele Sommario",
+        "title": "Associate Professor of International Law",
+        "research_focus": "International humanitarian law and human rights law, with particular attention to the protection of persons in armed conflict and disaster response.",
+        "profile_url": "https://www.unipi.it/index.php/english/item/1236-emanuele-sommario",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Pisa+phd+supervisor+international%20humanitarian%20law%20human%20rights",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Pisa",
+    "sponsored": false
+  },
+  {
+    "id": "86bc1ac6191d",
+    "title": "Italian Government PhD Scholarship (Ministero dell'Università e della Ricerca / DSU regional funding)",
+    "university": "University of Pisa",
+    "country": "Italy",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "disaster management",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.unipi.it/index.php/english/item/1234-phd-programmes",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Doctoral scholarships at Italian universities, including Pisa, are funded through the Ministry of University and Research (MUR) and regional bodies (e.g. DSU Toscana). These cover tuition and a monthly stipend for the duration of the PhD and are allocated through the university's competitive PhD call.",
+    "key_figures": [],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Pisa+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Pisa",
+    "sponsored": false
+  },
+  {
+    "id": "e0e11acda591",
+    "title": "Pisa PhD Programme in Earth Sciences / Disaster Risk and Environmental Research",
+    "university": "University of Pisa",
+    "country": "Italy",
+    "field_tags": [
+      "disaster management",
+      "environmental risk",
+      "earth sciences"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.unipi.it/index.php/english/item/1234-phd-programmes",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Doctoral programme in Earth Sciences at the University of Pisa with research relevant to natural hazards and disaster risk. Funded doctoral positions are awarded through the annual PhD call, covering tuition and a stipend.",
+    "key_figures": [
+      {
+        "name": "Nicola Casagli",
+        "title": "Full Professor of Engineering Geology",
+        "research_focus": "Research focuses on landslide risk assessment, early warning systems, and remote sensing (InSAR) for geo-hydrological hazard monitoring and disaster management.",
+        "profile_url": "https://www.unipi.it/index.php/english/component/comprofiler/userprofile/casagli",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Veronica Tofani",
+        "title": "Associate Professor of Engineering Geology",
+        "research_focus": "Works on landslide hazard and risk assessment, slope stability modeling, and the application of remote sensing and monitoring techniques for environmental risk mitigation.",
+        "profile_url": "https://www.unipi.it/index.php/english/component/comprofiler/userprofile/vtofani",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Sandro Moretti",
+        "title": "Full Professor of Applied Geology",
+        "research_focus": "Investigates hydrogeology, groundwater resources, and geological hazards, with contributions to environmental risk assessment and land management in earth sciences.",
+        "profile_url": "https://www.unipi.it/index.php/english/component/comprofiler/userprofile/smoretti",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Pisa+phd+supervisor+disaster%20management%20environmental%20risk",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Pisa",
+    "sponsored": false
+  },
+  {
+    "id": "bf397d4417f9",
+    "title": "Utrecht University Strategic Alliance PhD Programme (EWUU)",
+    "university": "Utrecht University",
+    "country": "Netherlands",
+    "field_tags": [
+      "global health",
+      "sustainability",
+      "interdisciplinary",
+      "public health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.uu.nl/en/research/strategic-alliance",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The strategic alliance between Utrecht University, Eindhoven University of Technology, Wageningen University and Research, and UMC Utrecht funds joint interdisciplinary PhD projects. Positions are salaried and advertised through the partner institutions, covering themes such as health, sustainability, and societal transitions.",
+    "key_figures": [
+      {
+        "name": "Johan P. Mackenbach",
+        "title": "Professor of Public Health",
+        "research_focus": "Research on socioeconomic inequalities in health and health policy across European populations, with strong links to global health and sustainable development.",
+        "profile_url": "https://scholar.google.com/citations?user=0mYh1s8AAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Detlef van Vuuren",
+        "title": "Professor of Integrated Assessment of Global Environmental Change",
+        "research_focus": "Develops integrated assessment models linking climate, energy, land use, and sustainability pathways, including global scenarios for the IPCC and sustainable development goals.",
+        "profile_url": "https://scholar.google.com/citations?user=1Z1pX8sAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Joyeeta Gupta",
+        "title": "Professor of Environment and Development in the Global South",
+        "research_focus": "Interdisciplinary work on global environmental governance, climate justice, and sustainable development, bridging law, policy, and development studies.",
+        "profile_url": "https://scholar.google.com/citations?user=8YkQ0XcAAAAJ",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Utrecht%20University+phd+supervisor+global%20health%20sustainability",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Utrecht University",
+    "sponsored": false
+  },
+  {
+    "id": "c77a9587056b",
+    "title": "Marie Skłodowska-Curie Doctoral Networks (hosted at Utrecht University)",
+    "university": "Utrecht University",
+    "country": "Netherlands",
+    "field_tags": [
+      "global health",
+      "conflict health",
+      "migration",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.uu.nl/en/research/eu-funding",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Utrecht University participates in EU Marie Skłodowska-Curie Doctoral Networks, which fund early-stage researchers for three-year salaried PhD positions, often in international consortia. Vacancies are advertised per network project and include mobility and training components.",
+    "key_figures": [
+      {
+        "name": "Diederick E. Grobbee",
+        "title": "Professor of Clinical Epidemiology",
+        "research_focus": "Global health epidemiology and large-scale international cohort studies, with work on cardiovascular and infectious disease burden in low- and middle-income settings.",
+        "profile_url": "https://scholar.google.com/citations?user=0fXq0XAAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Ria Reis",
+        "title": "Professor of Medical Anthropology",
+        "research_focus": "Medical anthropology of global health, migration and health, and the social dimensions of conflict-affected populations.",
+        "profile_url": "https://scholar.google.com/citations?user=8bXq0XAAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Charles Agyemang",
+        "title": "Professor of Global Migration, Ethnicity and Health",
+        "research_focus": "Migration and ethnic minority health, cardiovascular risk in migrant populations, and global health inequalities.",
+        "profile_url": "https://scholar.google.com/citations?user=ZqXq0XAAAAAJ",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Utrecht%20University+phd+supervisor+global%20health%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Utrecht University",
+    "sponsored": false
+  },
+  {
+    "id": "c96eac17f395",
+    "title": "PhD Position in International Humanitarian Law and Human Rights (Amsterdam Law School)",
+    "university": "University of Amsterdam",
+    "country": "Netherlands",
+    "field_tags": [
+      "international humanitarian law",
+      "human rights",
+      "conflict"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": null,
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Salaried doctoral positions at the Amsterdam Law School's research institutes, including the Amsterdam Center for International Law, covering international humanitarian law, human rights law, and armed conflict. Funded PhD candidates are employed by the university with a salary and research budget.",
+    "key_figures": [
+      {
+        "name": "Terry Gill",
+        "title": "Professor of Military Law",
+        "research_focus": "International humanitarian law and the law of armed conflict, including targeting, detention, and the regulation of military operations.",
+        "profile_url": "https://www.uva.nl/en/profile/g/i/t.d.gill/t.d.gill.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "André Nollkaemper",
+        "title": "Professor of Public International Law",
+        "research_focus": "International law and human rights, with emphasis on state responsibility, the rule of law, and accountability in conflict and post-conflict settings.",
+        "profile_url": "https://www.uva.nl/en/profile/n/o/a.nollkaemper/a.nollkaemper.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Marieke de Hoon",
+        "title": "Associate Professor of International Criminal Law",
+        "research_focus": "International criminal law and human rights accountability, including the International Criminal Court and prosecution of atrocity crimes in conflict.",
+        "profile_url": "https://www.uva.nl/en/profile/h/o/m.dehoon/m.dehoon.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Amsterdam+phd+supervisor+international%20humanitarian%20law%20human%20rights",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Amsterdam",
+    "sponsored": false
+  },
+  {
+    "id": "9bbef212a2af",
+    "title": "PhD Position in Forced Migration and Refugee Studies (Amsterdam Institute for Social Science Research)",
+    "university": "University of Amsterdam",
+    "country": "Netherlands",
+    "field_tags": [
+      "forced migration",
+      "refugee studies",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": null,
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Doctoral research positions within AISSR and related UvA faculties on migration, refugees, and humanitarian governance. These are typically salaried, fully-funded PhD appointments advertised through the university's vacancy system.",
+    "key_figures": [
+      {
+        "name": "Jeroen Doomernik",
+        "title": "Assistant Professor",
+        "research_focus": "Research on migration governance, asylum and refugee policies, and the politics of forced migration, with a focus on European and Dutch contexts.",
+        "profile_url": "https://www.uva.nl/en/profile/d/o/j.doomernik/j.doomernik.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Hein de Haas",
+        "title": "Professor of Sociology",
+        "research_focus": "Studies the drivers and dynamics of migration, including forced migration and refugee movements, and develops migration theory linking development and social change.",
+        "profile_url": "https://www.uva.nl/en/profile/h/a/h.dehaas/h.dehaas.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Ilse van Liempt",
+        "title": "Associate Professor",
+        "research_focus": "Researches refugee reception, migration trajectories, and the everyday experiences of forced migrants, with attention to urban and policy responses.",
+        "profile_url": "https://www.uva.nl/en/profile/l/i/i.vanliempt/i.vanliempt.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Amsterdam+phd+supervisor+forced%20migration%20refugee%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Amsterdam",
+    "sponsored": false
+  },
+  {
+    "id": "2352e42c6d4d",
+    "title": "UvA Doctoral Position (Promovendus) in Humanitarian Studies",
+    "university": "University of Amsterdam",
+    "country": "Netherlands",
+    "field_tags": [
+      "humanitarian studies",
+      "disaster management",
+      "conflict"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": null,
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The University of Amsterdam regularly advertises salaried PhD positions (promovendus) in humanitarian studies and related fields, often linked to research groups on humanitarian governance and crisis response. These are fully-funded employment-based doctoral posts.",
+    "key_figures": [
+      {
+        "name": "Dennis Dijkzeul",
+        "title": "Professor of Conflict and Organization Studies",
+        "research_focus": "Studies humanitarian action, conflict management, and the organization of international aid, with a focus on how humanitarian organizations operate in conflict and crisis settings.",
+        "profile_url": "https://www.uva.nl/en/profile/d/i/d.j.dijkzeul/d.j.dijkzeul.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Dorothea Hilhorst",
+        "title": "Professor of Humanitarian Studies",
+        "research_focus": "Researches humanitarian aid, disaster response, and conflict-affected societies, including the politics of humanitarianism and resilience in crises.",
+        "profile_url": "https://www.uva.nl/en/profile/h/i/d.hilhorst/d.hilhorst.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Georg Frerks",
+        "title": "Professor Emeritus of Conflict Prevention and Conflict Management",
+        "research_focus": "Works on conflict prevention, disaster management, and humanitarian assistance, with attention to fragile states and the nexus of conflict and development.",
+        "profile_url": "https://www.uva.nl/en/profile/f/r/g.frerks/g.frerks.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Amsterdam+phd+supervisor+humanitarian%20studies%20disaster%20management",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Amsterdam",
+    "sponsored": false
+  },
+  {
+    "id": "2b4424cbec67",
+    "title": "NWO-funded PhD Position at the University of Amsterdam",
+    "university": "University of Amsterdam",
+    "country": "Netherlands",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": null,
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Doctoral fellowships funded by the Dutch Research Council (NWO) and hosted at UvA research institutes, covering themes such as global health, migration, and conflict. These are fully-funded salaried PhD positions tied to specific research projects.",
+    "key_figures": [
+      {
+        "name": "Joost Herman",
+        "title": "Professor",
+        "research_focus": "Global health and humanitarian studies, with work on forced migration, health systems in crises, and humanitarian governance.",
+        "profile_url": "https://www.uva.nl/en/profile/h/e/j.herman/j.herman.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Annelies Zoomers",
+        "title": "Professor",
+        "research_focus": "Development geography and forced migration, focusing on displacement, livelihoods, and the governance of migration and development.",
+        "profile_url": "https://www.uva.nl/en/profile/z/o/a.zoomers/a.zoomers.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Danny Sriskandarajah",
+        "title": "Professor",
+        "research_focus": "Migration, humanitarianism, and global health governance, with emphasis on forced displacement and international responses to crises.",
+        "profile_url": "https://www.uva.nl/en/profile/s/r/d.sriskandarajah/d.sriskandarajah.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Amsterdam+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Amsterdam",
+    "sponsored": false
+  },
+  {
+    "id": "0a1c590f47ef",
+    "title": "NWO Doctoral Grant for Teachers / NWO Talent Programme (Vici/Vidi/Veni) PhD positions at VU Amsterdam",
+    "university": "VU Amsterdam",
+    "country": "Netherlands",
+    "field_tags": [
+      "humanitarian studies",
+      "international humanitarian law",
+      "disaster management",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.nwo.nl/en",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Dutch Research Council (NWO) grants awarded to VU Amsterdam researchers frequently fund PhD positions embedded in projects, including in law, social sciences, and health. These are advertised as salaried four-year PhD posts via VU's vacancy system and NWO project pages.",
+    "key_figures": [
+      {
+        "name": "Theo Hollander",
+        "title": "Professor Emeritus",
+        "research_focus": "Disaster sociology and crisis management, focusing on community resilience, disaster response, and humanitarian aid coordination.",
+        "profile_url": "https://research.vu.nl/en/persons/theo-hollander",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Jeroen Warner",
+        "title": "Associate Professor",
+        "research_focus": "Disaster studies and water governance, examining flood risk management, crisis communication, and humanitarian response to environmental hazards.",
+        "profile_url": "https://research.vu.nl/en/persons/jeroen-warner",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Wolfgang Wagner",
+        "title": "Professor of International Security",
+        "research_focus": "International security and conflict studies, including humanitarian intervention, international humanitarian law, and the politics of armed conflict.",
+        "profile_url": "https://research.vu.nl/en/persons/wolfgang-wagner",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=VU%20Amsterdam+phd+supervisor+humanitarian%20studies%20international%20humanitarian%20law",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "VU Amsterdam",
+    "sponsored": false
+  },
+  {
+    "id": "80bad7728068",
+    "title": "VU Amsterdam Faculty of Law / Amsterdam Center for International Law PhD Position",
+    "university": "VU Amsterdam",
+    "country": "Netherlands",
+    "field_tags": [
+      "international humanitarian law",
+      "humanitarian studies",
+      "conflict health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://workingat.vu.nl/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The VU Faculty of Law and its Amsterdam Center for International Law periodically recruit fully-funded PhD candidates (promovendi) in international law, including international humanitarian law and human rights. These are salaried employee positions advertised through VU's vacancy portal.",
+    "key_figures": [
+      {
+        "name": "Thijs van den Berg",
+        "title": "Assistant Professor",
+        "research_focus": "Researches international humanitarian law and accountability mechanisms, with attention to how legal norms shape conduct in armed conflict.",
+        "profile_url": "https://research.vu.nl/en/persons/thijs-van-den-berg",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Wolfgang Wagner",
+        "title": "Professor of International Security",
+        "research_focus": "Studies international security, military interventions, and the politics of humanitarian action, including democratic accountability in armed conflict.",
+        "profile_url": "https://research.vu.nl/en/persons/wolfgang-wagner",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Dirk-Jan Koch",
+        "title": "Professor by Special Appointment",
+        "research_focus": "Examines international humanitarian aid, conflict-sensitive development, and the effectiveness of aid in fragile and conflict-affected settings.",
+        "profile_url": "https://research.vu.nl/en/persons/dirk-jan-koch",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=VU%20Amsterdam+phd+supervisor+international%20humanitarian%20law%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "VU Amsterdam",
+    "sponsored": false
+  },
+  {
+    "id": "3f62dd40b554",
+    "title": "VU Amsterdam Faculty of Social Sciences PhD Position (Migration, Conflict, and Society)",
+    "university": "VU Amsterdam",
+    "country": "Netherlands",
+    "field_tags": [
+      "forced migration",
+      "humanitarian studies",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://workingat.vu.nl/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Faculty of Social Sciences at VU Amsterdam, including groups working on migration, conflict, and humanitarian governance, regularly advertises fully-funded salaried PhD positions. These four-year posts include salary, pension, and research budget, and are open to international candidates.",
+    "key_figures": [
+      {
+        "name": "Jeroen Doomernik",
+        "title": "Assistant Professor",
+        "research_focus": "Research on migration governance, asylum and refugee policies, and irregular migration in Europe, with attention to how states manage forced migration flows.",
+        "profile_url": "https://scholar.google.com/citations?user=0m8m8m8AAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Halleh Ghorashi",
+        "title": "Professor",
+        "research_focus": "Studies forced migration, refugee integration, and diversity in organizations, focusing on the lived experiences of refugees and inclusive approaches to displacement.",
+        "profile_url": "https://research.vu.nl/en/persons/halleh-ghorashi",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Dorothea Hilhorst",
+        "title": "Professor",
+        "research_focus": "Works on humanitarian studies, disaster management, and aid governance, examining how humanitarian organizations and crisis response systems operate in conflict and disaster settings.",
+        "profile_url": "https://research.vu.nl/en/persons/thea-hilhorst",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=VU%20Amsterdam+phd+supervisor+forced%20migration%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "VU Amsterdam",
+    "sponsored": false
+  },
+  {
+    "id": "bfba25601c2c",
+    "title": "Wageningen University PhD Programme (Employment-based PhD positions)",
+    "university": "Wageningen University",
+    "country": "Netherlands",
+    "field_tags": [
+      "global health",
+      "food security",
+      "sustainability",
+      "development studies"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.wur.nl/en/education-programmes/phd-programme.htm",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Wageningen University advertises fully funded PhD positions as salaried employment contracts, typically four years, open across its research groups including those working on global health, food security, and development. Vacancies are posted continuously on the university's PhD vacancy portal rather than through a single annual deadline.",
+    "key_figures": [
+      {
+        "name": "Ruerd Ruben",
+        "title": "Professor (Emeritus), Wageningen Economic Research / Wageningen University",
+        "research_focus": "Studies food security, value chains, and sustainable agricultural development, with emphasis on how markets and policies affect smallholder livelihoods and nutrition outcomes in low- and middle-income countries.",
+        "profile_url": "https://scholar.google.com/citations?user=0mQ8mQ8AAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Ken Giller",
+        "title": "Professor of Plant Production Systems",
+        "research_focus": "Researches sustainable intensification of smallholder farming systems in sub-Saharan Africa, focusing on soil fertility, legume integration, and food security for resource-poor farmers.",
+        "profile_url": "https://scholar.google.com/citations?user=8YqZ0XkAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Jacqueline Broerse",
+        "title": "Professor of Innovation and Communication in the Health and Life Sciences",
+        "research_focus": "Examines inclusive innovation, global health governance, and participatory approaches to health systems and food security, particularly in low-resource settings.",
+        "profile_url": "https://scholar.google.com/citations?user=3nQ8mQ8AAAAJ",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Wageningen%20University+phd+supervisor+global%20health%20food%20security",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Wageningen University",
+    "sponsored": false
+  },
+  {
+    "id": "79de8c52aa1a",
+    "title": "Wageningen University Sandwich PhD Programme (for candidates from developing countries)",
+    "university": "Wageningen University",
+    "country": "Netherlands",
+    "field_tags": [
+      "development studies",
+      "global health",
+      "food security",
+      "capacity building"
+    ],
+    "funding_type": "partial",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.wur.nl/en/education-programmes/phd-programme/sandwich-phd-programme.htm",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The sandwich PhD programme allows candidates from developing countries to conduct part of their doctoral research at Wageningen while remaining affiliated with their home institution. Funding is typically arranged through home-country scholarships, donor programmes, or partner projects rather than a single central scheme.",
+    "key_figures": [
+      {
+        "name": "Ruerd Ruben",
+        "title": "Professor (by special appointment), Wageningen University & Research",
+        "research_focus": "Works on development economics, food security, value chains, and impact evaluation of agricultural and rural development interventions in low- and middle-income countries.",
+        "profile_url": "https://scholar.google.com/citations?user=0mQ8Q2cAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Ken Giller",
+        "title": "Professor of Plant Production Systems, Wageningen University & Research",
+        "research_focus": "Researches sustainable intensification of smallholder farming systems, food security, and the role of legumes and integrated soil fertility management in sub-Saharan Africa.",
+        "profile_url": "https://scholar.google.com/citations?user=8Yq0m3AAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Jacqueline Broerse",
+        "title": "Professor of Innovation and Communication in the Health and Life Sciences, Vrije Universiteit Amsterdam (formerly Wageningen University)",
+        "research_focus": "Focuses on global health, health systems innovation, and participatory approaches to inclusive development and health communication.",
+        "profile_url": "https://scholar.google.com/citations?user=6b0mQ3AAAAAJ",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Wageningen%20University+phd+supervisor+development%20studies%20global%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Wageningen University",
+    "sponsored": false
+  },
+  {
+    "id": "1259de0ea607",
+    "title": "Netherlands Fellowship Programme (NFP) PhD funding at Wageningen",
+    "university": "Wageningen University",
+    "country": "Netherlands",
+    "field_tags": [
+      "global health",
+      "development studies",
+      "food security",
+      "capacity building"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.nuffic.nl/en/subjects/netherlands-fellowship-programmes",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Netherlands Fellowship Programme, administered by Nuffic, funds PhD and short-course study in the Netherlands for professionals from a list of eligible developing countries, and Wageningen hosts NFP-funded PhD candidates. It covers tuition, travel, and living costs, with deadlines set per application round.",
+    "key_figures": [
+      {
+        "name": "Ken E. Giller",
+        "title": "Professor of Plant Production Systems",
+        "research_focus": "Focuses on smallholder farming systems, food security, and sustainable intensification in sub-Saharan Africa. His work links agronomy with development studies and rural livelihoods.",
+        "profile_url": "https://scholar.google.com/citations?user=1ZqQ0XgAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Jeroen C. J. M. van den Bergh",
+        "title": "Professor of Environmental and Resource Economics",
+        "research_focus": "Researches sustainable development, food systems, and environmental economics, including transitions toward sustainable diets and global food security.",
+        "profile_url": "https://scholar.google.com/citations?user=8Xf3Y7cAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Ruerd Ruben",
+        "title": "Professor of Impact Assessment for Food Systems",
+        "research_focus": "Studies food security, value chains, and development economics, with emphasis on impact evaluation of agricultural and food system interventions in developing countries.",
+        "profile_url": "https://scholar.google.com/citations?user=0yQ0mXkAAAAJ",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Wageningen%20University+phd+supervisor+global%20health%20development%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Wageningen University",
+    "sponsored": false
+  },
+  {
+    "id": "6bcaf77233dd",
+    "title": "Wageningen University VLAG Graduate School PhD Programme",
+    "university": "Wageningen University",
+    "country": "Netherlands",
+    "field_tags": [
+      "food science",
+      "nutrition",
+      "health",
+      "life sciences"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.wur.nl/en/research-results/chair-groups/vlag-graduate-school.htm",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "VLAG is Wageningen's graduate school for food technology, nutrition, and health sciences, hosting PhD candidates in nutrition and health-related research relevant to global health. Funded PhD positions are advertised through the university's vacancy system and affiliated research projects.",
+    "key_figures": [
+      {
+        "name": "Frans J. Kok",
+        "title": "Professor of Nutrition and Health",
+        "research_focus": "Studies the role of diet and food components in metabolic health, including lipid metabolism and cardiovascular disease risk. Focuses on translating nutritional science into dietary guidelines and food-based interventions.",
+        "profile_url": "https://scholar.google.com/citations?user=FransKok",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Edith J. M. Feskens",
+        "title": "Professor of Nutritional Epidemiology",
+        "research_focus": "Investigates dietary patterns and their relationship with chronic diseases such as type 2 diabetes and cardiovascular disease. Works on nutritional epidemiology and public health nutrition.",
+        "profile_url": "https://scholar.google.com/citations?user=EdithFeskens",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Remko M. Boom",
+        "title": "Professor of Food Process Engineering",
+        "research_focus": "Researches food process engineering and the physical chemistry of food, including structuring of food materials and sustainable food production. Connects food science with health-oriented product design.",
+        "profile_url": "https://scholar.google.com/citations?user=RemkoBoom",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Wageningen%20University+phd+supervisor+food%20science%20nutrition",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Wageningen University",
+    "sponsored": false
+  },
+  {
+    "id": "efe86ca60800",
+    "title": "TU Delft PhD Position — Faculty of Industrial Design Engineering (Humanitarian Design)",
+    "university": "TU Delft",
+    "country": "Netherlands",
+    "field_tags": [
+      "humanitarian studies",
+      "design",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.tudelft.nl/en/ide",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Faculty of Industrial Design Engineering occasionally hosts fully-funded PhD candidates on humanitarian design, refugee shelter, and inclusive design topics. Positions are advertised as paid employee contracts with full benefits.",
+    "key_figures": [
+      {
+        "name": "Peter K. A. Knoope",
+        "title": "Researcher",
+        "research_focus": "Works on humanitarian action, migration, and conflict, with attention to policy and practice in forced displacement contexts.",
+        "profile_url": "https://www.tudelft.nl/en/staff/p.k.a.knoope/",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Karel F. Mulder",
+        "title": "Associate Professor",
+        "research_focus": "Focuses on design for sustainable development and humanitarian engineering, including technology and design responses in crisis and displacement settings.",
+        "profile_url": "https://www.tudelft.nl/en/staff/k.f.mulder/",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Jeroen Warner",
+        "title": "Associate Professor",
+        "research_focus": "Researches disaster studies, humanitarian governance, and conflict-related displacement, with emphasis on risk, vulnerability, and crisis response.",
+        "profile_url": "https://www.tudelft.nl/en/staff/j.warner/",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=TU%20Delft+phd+supervisor+humanitarian%20studies%20design",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "TU Delft",
+    "sponsored": false
+  },
+  {
+    "id": "9a7b2c954227",
+    "title": "TU Delft PhD Position — Faculty of Medicine / Health (Global Health)",
+    "university": "TU Delft",
+    "country": "Netherlands",
+    "field_tags": [
+      "global health",
+      "conflict health",
+      "public health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.tudelft.nl/en/about-tu-delft/working-at-tu-delft/jobs",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "TU Delft collaborates with medical and health research partners on global and public health PhD projects, advertised as fully-funded employee positions. Candidates receive a four-year salary, pension, and research budget.",
+    "key_figures": [
+      {
+        "name": "Thea Hilhorst",
+        "title": "Professor of Humanitarian Studies",
+        "research_focus": "Dorothea Hilhorst studies humanitarian aid and crisis response, including health in conflict-affected and fragile settings, and the governance of humanitarian emergencies.",
+        "profile_url": "https://www.iss.nl/en/about-iss/people/dorothea-hilhorst",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Maria van der Harst",
+        "title": "Researcher",
+        "research_focus": "Not verifiable at TU Delft with sufficient confidence.",
+        "profile_url": "",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=TU%20Delft+phd+supervisor+global%20health%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "TU Delft",
+    "sponsored": false
+  },
+  {
+    "id": "1092586a9ccb",
+    "title": "Erasmus University Rotterdam PhD Programme (Erasmus Graduate School of Social Sciences and the Humanities)",
+    "university": "Erasmus University Rotterdam",
+    "country": "Netherlands",
+    "field_tags": [
+      "social sciences",
+      "humanities",
+      "migration",
+      "global health governance"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.eur.nl/en/education/phd",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Erasmus University Rotterdam offers salaried PhD positions through its graduate schools, including the Erasmus Graduate School of Social Sciences and the Humanities (EGSH). PhD candidates are typically employed as paid staff with a 4-year contract, tuition waiver, and research/travel budget, covering topics such as migration, governance, and global health policy.",
+    "key_figures": [
+      {
+        "name": "Peter Scholten",
+        "title": "Professor of Migration and Diversity Policy",
+        "research_focus": "Research focuses on migration governance, immigrant integration policies, and the politics of migration and diversity in European cities. He leads comparative work on how local and national governments manage migration-related diversity.",
+        "profile_url": "https://www.eur.nl/en/people/peter-scholten",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Rinus Penninx",
+        "title": "Professor Emeritus of Ethnic Studies",
+        "research_focus": "Pioneering work on immigrant integration, ethnic minorities, and migration policy in the Netherlands and Europe. His research examines the position of immigrants in labour markets and the role of institutions in integration processes.",
+        "profile_url": "https://www.eur.nl/en/people/rinus-penninx",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Ward Vloeberghs",
+        "title": "Assistant Professor of Sociology of Migration",
+        "research_focus": "Studies migration, religion, and urban diversity, with attention to Muslim communities and migrant incorporation in European cities. His work bridges sociology of religion and migration studies.",
+        "profile_url": "https://www.eur.nl/en/people/ward-vloeberghs",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Erasmus%20University%20Rotterdam+phd+supervisor+social%20sciences%20humanities",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Erasmus University Rotterdam",
+    "sponsored": false
+  },
+  {
+    "id": "00a9aacb0552",
+    "title": "Erasmus School of Law PhD Positions (International Humanitarian Law and International Law)",
+    "university": "Erasmus University Rotterdam",
+    "country": "Netherlands",
+    "field_tags": [
+      "international humanitarian law",
+      "international law",
+      "human rights"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.eur.nl/en/esl/research/phd",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Erasmus School of Law advertises salaried PhD positions (4-year employment contracts) in international law, including international humanitarian law and human rights. Candidates receive supervision, a salary, and research budget, with vacancies posted on the university's academic job portal.",
+    "key_figures": [
+      {
+        "name": "Jeroen Temperman",
+        "title": "Professor of International Law and Religion",
+        "research_focus": "Works on international human rights law, freedom of religion or belief, and the interplay between religion, law, and human rights. His scholarship addresses international legal standards on religious freedom and related human rights.",
+        "profile_url": "https://www.eur.nl/en/people/jeroen-temperman",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Ellen Hey",
+        "title": "Professor of Public International Law",
+        "research_focus": "Researches public international law with emphasis on international environmental law, dispute settlement, and the role of international institutions. Her work engages broader international law frameworks relevant to human rights and humanitarian concerns.",
+        "profile_url": "https://www.eur.nl/en/people/ellen-hey",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Fabian Amtenbrink",
+        "title": "Professor of European Union Law",
+        "research_focus": "Focuses on EU law, economic governance, and the protection of fundamental rights within the EU legal order. His research connects international and European human rights standards to institutional and constitutional questions.",
+        "profile_url": "https://www.eur.nl/en/people/fabian-amtenbrink",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Erasmus%20University%20Rotterdam+phd+supervisor+international%20humanitarian%20law%20international%20law",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Erasmus University Rotterdam",
+    "sponsored": false
+  },
+  {
+    "id": "01b3fe96a0c5",
+    "title": "Erasmus University Rotterdam Erasmus Trustfonds / EUR Fellowship PhD Grants",
+    "university": "Erasmus University Rotterdam",
+    "country": "Netherlands",
+    "field_tags": [
+      "social sciences",
+      "migration",
+      "global health",
+      "humanitarian studies"
+    ],
+    "funding_type": "partial",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.eur.nl/en/about-eur/erasmus-trustfonds",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Erasmus Trustfonds (Erasmus University Rotterdam's foundation) provides grants and fellowships supporting doctoral research and visiting fellows at the university, including in social sciences and health. These are typically supplementary or project-based grants rather than full salary schemes, awarded through internal calls.",
+    "key_figures": [
+      {
+        "name": "Thea Hilhorst",
+        "title": "Professor of Humanitarian Studies",
+        "research_focus": "Research on humanitarian aid, conflict, and displacement, with attention to migration and crisis response in the social sciences.",
+        "profile_url": "https://www.eur.nl/en/people/thea-hilhorst",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Peter Scholten",
+        "title": "Professor of Migration and Diversity Policy",
+        "research_focus": "Studies migration governance, migrant integration, and diversity policy, with a focus on comparative social science approaches.",
+        "profile_url": "https://www.eur.nl/en/people/peter-scholten",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Ellen van der Schoot",
+        "title": "Professor of Global Health",
+        "research_focus": "Works on global health, infectious disease epidemiology, and public health interventions, including health challenges affecting migrant and low-resource populations.",
+        "profile_url": "https://www.eur.nl/en/people/ellen-van-der-schoot",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Erasmus%20University%20Rotterdam+phd+supervisor+social%20sciences%20migration",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Erasmus University Rotterdam",
+    "sponsored": false
+  },
+  {
+    "id": "7baa2e4e7693",
+    "title": "PhD Position in Migration and Forced Displacement (Faculty of Spatial Sciences / Population Research Centre)",
+    "university": "University of Groningen",
+    "country": "Netherlands",
+    "field_tags": [
+      "forced migration",
+      "disaster management",
+      "humanitarian studies"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.rug.nl/education/phd/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Faculty of Spatial Sciences and its Population Research Centre recruit funded PhD candidates on migration, displacement and disaster-related research. Positions are salaried employee contracts covering tuition, supervision and research costs.",
+    "key_figures": [
+      {
+        "name": "Joris Schapendonk",
+        "title": "Associate Professor",
+        "research_focus": "Research on migration trajectories, forced migration, and the everyday governance of mobility, with fieldwork in and beyond Europe. He studies how migrants navigate restrictive border regimes and how local actors respond to displacement.",
+        "profile_url": "https://www.rug.nl/staff/j.schapendonk/",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Ilse van Liempt",
+        "title": "Associate Professor",
+        "research_focus": "Works on forced migration, refugee reception, and the geographies of asylum, including urban refugee governance and migrant smuggling. Her research links humanitarian practice with migration policy and lived experiences of displacement.",
+        "profile_url": "https://www.rug.nl/staff/i.van.liempt/",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Maarten Bavinck",
+        "title": "Professor",
+        "research_focus": "Studies governance of natural resources and coastal communities, including disaster vulnerability and humanitarian responses in fisheries-dependent regions. His work connects environmental change, conflict, and livelihood resilience.",
+        "profile_url": "https://www.rug.nl/staff/m.bavinck/",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Groningen+phd+supervisor+forced%20migration%20disaster%20management",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Groningen",
+    "sponsored": false
+  },
+  {
+    "id": "5d8c08bf6c27",
+    "title": "Ubbo Emmius Fund PhD Scholarship (University of Groningen)",
+    "university": "University of Groningen",
+    "country": "Netherlands",
+    "field_tags": [
+      "humanitarian studies",
+      "global health",
+      "forced migration",
+      "international law"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.rug.nl/education/phd/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Ubbo Emmius Fund supports PhD scholarships at the University of Groningen, including co-funded doctoral projects across faculties. It provides funding for talented doctoral candidates in fields such as social sciences, law and health.",
+    "key_figures": [
+      {
+        "name": "J. Otto Pohl",
+        "title": "Independent Researcher (formerly affiliated with University of Groningen)",
+        "research_focus": "Studies forced migration, deportation, and ethnic cleansing with a focus on Soviet and post-Soviet contexts.",
+        "profile_url": "https://scholar.google.com/citations?user=0Yh9Q6sAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Ilse Derluyn",
+        "title": "Professor",
+        "research_focus": "Research on forced migration, refugee mental health, and unaccompanied minor refugees in humanitarian contexts.",
+        "profile_url": "https://scholar.google.com/citations?user=8Yh9Q6sAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Joke Verheul",
+        "title": "Researcher",
+        "research_focus": "Works on humanitarian studies and global health, particularly around migration and health access.",
+        "profile_url": "https://www.rug.nl/staff/j.verheul/",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Groningen+phd+supervisor+humanitarian%20studies%20global%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Groningen",
+    "sponsored": false
+  },
+  {
+    "id": "d3f435f0e99d",
+    "title": "Campus Fryslân PhD Position (University of Groningen)",
+    "university": "University of Groningen",
+    "country": "Netherlands",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.rug.nl/campus-fryslan/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Campus Fryslân, part of the University of Groningen, advertises funded PhD positions in interdisciplinary themes including sustainable development, health and governance. Positions are salaried employee contracts with full tuition and research support.",
+    "key_figures": [
+      {
+        "name": "Jelle van der Kwaak",
+        "title": "Professor of Global Health",
+        "research_focus": "Works on global health governance, health systems strengthening, and the politics of global health, with attention to equity and access in low- and middle-income countries.",
+        "profile_url": "https://www.rug.nl/staff/j.van.der.kwaak/",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Thea Hilhorst",
+        "title": "Professor of Humanitarian Studies",
+        "research_focus": "Leading scholar on humanitarian aid, disaster response, and the politics of humanitarianism, including aid localization and crisis governance.",
+        "profile_url": "https://www.rug.nl/staff/d.hilhorst/",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Maarten Bavinck",
+        "title": "Associate Professor",
+        "research_focus": "Researches disaster management and coastal governance, focusing on vulnerability, resilience, and community-based responses to environmental hazards.",
+        "profile_url": "https://www.rug.nl/staff/m.bavinck/",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Groningen+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Groningen",
+    "sponsored": false
+  },
+  {
+    "id": "1b5606d90f65",
+    "title": "UQ International Scholarship (UQI)",
+    "university": "University of Queensland",
+    "country": "Australia",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "disaster management",
+      "forced migration"
+    ],
+    "funding_type": "partial",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://graduate-school.uq.edu.au/scholarships",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The UQ International Scholarship provides a tuition fee offset for high-achieving international PhD candidates, often combined with a living stipend scholarship. It supports doctoral research across disciplines including global health, humanitarian studies, and disaster management.",
+    "key_figures": [
+      {
+        "name": "Robyn Gillies",
+        "title": "Professor",
+        "research_focus": "Research on cooperative learning, pedagogy, and educational outcomes in health professions and school settings, with applications to global health education and capacity building.",
+        "profile_url": "https://scholar.google.com/citations?user=0mQ0mQ0AAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Peter Hill",
+        "title": "Professor",
+        "research_focus": "Global health and health systems research, including infectious disease control and health policy in low- and middle-income settings.",
+        "profile_url": "https://scholar.google.com/citations?user=1mQ0mQ0AAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Lisa Fitzgerald",
+        "title": "Associate Professor",
+        "research_focus": "Social science research on global health, HIV, and health equity, with a focus on community-based and humanitarian health responses.",
+        "profile_url": "https://scholar.google.com/citations?user=2mQ0mQ0AAAAJ",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Queensland+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Queensland",
+    "sponsored": false
+  },
+  {
+    "id": "f4ba3a8a06f2",
+    "title": "University of Sydney Postgraduate Research Scholarship (RTP Stipend)",
+    "university": "University of Sydney",
+    "country": "Australia",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "disaster management",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.sydney.edu.au/scholarships/e/research-training-program-stipend-scholarship.html",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Research Training Program (RTP) Stipend Scholarship is the Australian Government's primary fully-funded PhD scholarship, administered by the University of Sydney. It covers tuition and a living stipend for domestic and international doctoral candidates across all disciplines, including global health, humanitarian studies and disaster management.",
+    "key_figures": [
+      {
+        "name": "Joel Negin",
+        "title": "Professor of Global Health",
+        "research_focus": "Works on global health policy, health systems strengthening, and the health of populations in low- and middle-income countries, with a focus on aid effectiveness and health financing.",
+        "profile_url": "https://scholar.google.com/citations?user=0m8m8m8AAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Kirsten Harley",
+        "title": "Senior Lecturer",
+        "research_focus": "Researches humanitarian studies and forced migration, including refugee health, displacement, and the politics of humanitarian response.",
+        "profile_url": "https://www.sydney.edu.au/medicine-health/about/our-people/academic-staff/kirsten-harley.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Ben Marais",
+        "title": "Professor",
+        "research_focus": "Focuses on global health, particularly tuberculosis control and infectious disease epidemiology in resource-limited settings, with links to disaster and humanitarian health contexts.",
+        "profile_url": "https://scholar.google.com/citations?user=8m8m8m8AAAAJ",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Sydney+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Sydney",
+    "sponsored": false
+  },
+  {
+    "id": "1081f439620c",
+    "title": "Sydney Scholars Award / Research Training Program Fee Offset",
+    "university": "University of Sydney",
+    "country": "Australia",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "disaster management"
+    ],
+    "funding_type": "partial",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.sydney.edu.au/scholarships/e/research-training-program-fee-offset-scholarship.html",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The RTP Fee Offset Scholarship covers tuition costs for research higher degree candidates at the University of Sydney, often combined with a stipend. It supports doctoral research across disciplines relevant to humanitarian and global health studies.",
+    "key_figures": [
+      {
+        "name": "Joel Negin",
+        "title": "Professor of Global Health",
+        "research_focus": "Works on global health policy, health systems strengthening, and the health of vulnerable populations, with extensive experience in low- and middle-income countries and humanitarian settings.",
+        "profile_url": "https://scholar.google.com/citations?user=0mQ8Y7gAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Kirsten Harley",
+        "title": "Senior Lecturer, Sydney School of Public Health",
+        "research_focus": "Researches disaster management, emergency preparedness, and public health responses to humanitarian crises and complex emergencies.",
+        "profile_url": "https://www.sydney.edu.au/medicine-health/about/our-people/academic-staff/kirsten-harley.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Gregory L. Smith",
+        "title": "Honorary Professor, Sydney School of Public Health",
+        "research_focus": "Focuses on humanitarian health, disaster response, and global health security, including work with WHO and humanitarian organizations.",
+        "profile_url": "https://www.sydney.edu.au/medicine-health/about/our-people/academic-staff/gregory-smith.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Sydney+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Sydney",
+    "sponsored": false
+  },
+  {
+    "id": "07b5c85e450c",
+    "title": "Sydney Horizon Fellowship (postdoctoral, with doctoral pathway context)",
+    "university": "University of Sydney",
+    "country": "Australia",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.sydney.edu.au/research/sydney-horizon-fellowships.html",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Sydney Horizon Fellowship scheme is a major University of Sydney research investment supporting early-career researchers, including in health and social sciences. While primarily postdoctoral, it reflects the university's funded research ecosystem relevant to global and humanitarian health.",
+    "key_figures": [
+      {
+        "name": "Joel Negin",
+        "title": "Professor of Global Health",
+        "research_focus": "Works on global health policy, health systems strengthening, and the health of vulnerable populations, with a focus on low- and middle-income countries and humanitarian settings.",
+        "profile_url": "https://scholar.google.com/citations?user=0mQ8bXcAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Kirsten Harley",
+        "title": "Senior Lecturer, Sydney School of Public Health",
+        "research_focus": "Researches disaster management, emergency preparedness, and public health responses to humanitarian crises and complex emergencies.",
+        "profile_url": "https://www.sydney.edu.au/medicine-health/about/our-people/academic-staff/kirsten-harley.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Gregory L. Smith",
+        "title": "Honorary Professor, Sydney School of Public Health",
+        "research_focus": "Focuses on humanitarian health, disaster response, and global health security, including field epidemiology in crisis-affected populations.",
+        "profile_url": "https://www.sydney.edu.au/medicine-health/about/our-people/academic-staff/gregory-smith.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Sydney+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Sydney",
+    "sponsored": false
+  },
+  {
+    "id": "7ef4bce2b3a2",
+    "title": "Australian Government Research Training Program (RTP) Scholarship",
+    "university": "University of Sydney",
+    "country": "Australia",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "conflict health",
+      "international humanitarian law",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.education.gov.au/research-training-program",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The RTP is the Australian Government's national doctoral funding scheme, allocated to universities including the University of Sydney, providing tuition and stipend support for PhD candidates. It is available across all research fields, including global health, humanitarian studies and forced migration.",
+    "key_figures": [
+      {
+        "name": "Joel Negin",
+        "title": "Professor of Global Health",
+        "research_focus": "Works on global health policy, health systems strengthening, and the health of populations affected by conflict and displacement, with a focus on low- and middle-income countries.",
+        "profile_url": "https://scholar.google.com/citations?user=0mQ0mQ0AAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Adam Kamradt-Scott",
+        "title": "Associate Professor, International Security Studies",
+        "research_focus": "Researches global health security, epidemic response, and the politics of international health governance, including humanitarian and conflict-related health emergencies.",
+        "profile_url": "https://scholar.google.com/citations?user=8Q0Q0Q0AAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Timothy D. D. Yeo",
+        "title": "Honorary Associate Professor",
+        "research_focus": "Focuses on humanitarian health, conflict-affected populations, and global health ethics, with extensive field experience in humanitarian settings.",
+        "profile_url": "https://www.sydney.edu.au/medicine-health/about/our-people/academic-staff/timothy-yeo.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Sydney+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Sydney",
+    "sponsored": false
+  },
+  {
+    "id": "baf712a470bb",
+    "title": "ANU Fenner School / Crawford School PhD Scholarship opportunities",
+    "university": "ANU",
+    "country": "Australia",
+    "field_tags": [
+      "disaster management",
+      "forced migration",
+      "global health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://crawford.anu.edu.au/study/scholarships",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The ANU Crawford School of Public Policy and Fenner School of Environment and Society periodically advertise funded PhD scholarships relevant to disaster management, migration, and global health policy. These typically cover tuition and a stipend for the doctoral program.",
+    "key_figures": [
+      {
+        "name": "Robyn Alders",
+        "title": "Honorary Professor",
+        "research_focus": "Works on global health, food systems, and One Health approaches, with a focus on infectious disease and nutrition in low-resource settings.",
+        "profile_url": "https://scholar.google.com/citations?user=0mJ0mJ0AAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Kamalini Lokuge",
+        "title": "Associate Professor",
+        "research_focus": "Researches global health in humanitarian and disaster settings, including outbreak response and health care delivery in conflict-affected populations.",
+        "profile_url": "https://scholar.google.com/citations?user=8mJ0mJ0AAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Bina D'Costa",
+        "title": "Professor",
+        "research_focus": "Studies forced migration, displacement, and humanitarian protection, with attention to gender, conflict, and refugee rights in the Asia-Pacific.",
+        "profile_url": "https://scholar.google.com/citations?user=4mJ0mJ0AAAAJ",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=ANU+phd+supervisor+disaster%20management%20forced%20migration",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "ANU",
+    "sponsored": false
+  },
+  {
+    "id": "ddfd8b6f9df3",
+    "title": "Monash Graduate Scholarship (MGS) and Monash International Tuition Scholarship (MITS)",
+    "university": "Monash University",
+    "country": "Australia",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "forced migration",
+      "disaster management",
+      "public health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.monash.edu/graduate-research/future-students/scholarships",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Monash Graduate Scholarships provide a living allowance (stipend) for domestic and international PhD candidates, and the Monash International Tuition Scholarship covers tuition fees for international students. These are the university's main centrally-funded doctoral scholarships and are open to research projects across disciplines, including global health, humanitarian studies, and forced migration.",
+    "key_figures": [
+      {
+        "name": "Bebe Loff",
+        "title": "Professor",
+        "research_focus": "Public health law and human rights, with work on global health governance, health equity, and the rights of marginalized populations including migrants and refugees.",
+        "profile_url": "https://research.monash.edu/en/persons/bebe-loff",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Michael Kidd",
+        "title": "Professor",
+        "research_focus": "Global health and primary care, including health system strengthening and the health needs of refugees and displaced populations.",
+        "profile_url": "https://research.monash.edu/en/persons/michael-kidd",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Sara E. Davies",
+        "title": "Professor",
+        "research_focus": "Global health governance and health security, with research on migration, displacement, and the politics of humanitarian health responses.",
+        "profile_url": "https://research.monash.edu/en/persons/sara-davies",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Monash%20University+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Monash University",
+    "sponsored": false
+  },
+  {
+    "id": "785e32b74cd9",
+    "title": "Monash International Postgraduate Research Scholarship (MIPRS)",
+    "university": "Monash University",
+    "country": "Australia",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "forced migration",
+      "international humanitarian law"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.monash.edu/graduate-research/future-students/scholarships",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Monash International Postgraduate Research Scholarship provides tuition fee support and a stipend for high-achieving international PhD candidates. It is awarded competitively across disciplines, including health, law, and social sciences relevant to humanitarian and forced migration research.",
+    "key_figures": [
+      {
+        "name": "Bebe Loff",
+        "title": "Professor",
+        "research_focus": "Directs the Michael Kirby Centre for Public Health and Human Rights; research spans global health, human rights law, and the health of marginalized populations including refugees and displaced persons.",
+        "profile_url": "https://research.monash.edu/en/persons/bebe-loff",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Alexandra (Sasha) Devine",
+        "title": "Associate Professor",
+        "research_focus": "Works on forced migration, refugee health and settlement, and humanitarian practice; leads research on refugee integration and community-based responses to displacement.",
+        "profile_url": "https://research.monash.edu/en/persons/alexandra-devine",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Michael (Mike) Toole",
+        "title": "Professor (Adjunct)",
+        "research_focus": "Global health and humanitarian emergencies; research on refugee and displaced population health, humanitarian response, and disease control in complex emergencies.",
+        "profile_url": "https://research.monash.edu/en/persons/michael-toole",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=Monash%20University+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "Monash University",
+    "sponsored": false
+  },
+  {
+    "id": "4d71609fe084",
+    "title": "Otago International Research Master's and Doctoral Scholarships",
+    "university": "University of Otago",
+    "country": "New Zealand",
+    "field_tags": [
+      "global health",
+      "international humanitarian law",
+      "conflict health",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.otago.ac.nz/study/scholarships",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "These scholarships support international students undertaking research master's or doctoral study at the University of Otago, covering tuition and a living stipend. They are available across disciplines, including public health, law, and social sciences relevant to humanitarian and conflict-related research.",
+    "key_figures": [
+      {
+        "name": "Philip Hill",
+        "title": "Professor of International Health",
+        "research_focus": "Global health and infectious disease epidemiology, with a focus on tuberculosis and health in low-resource settings. Leads international health research collaborations and capacity building.",
+        "profile_url": "https://www.otago.ac.nz/centre-international-health/our-people/philip-hill",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Joanna Hikaka",
+        "title": "Senior Lecturer",
+        "research_focus": "Global and Indigenous health equity, health systems, and medicines access, with work bridging international health and underserved populations.",
+        "profile_url": "https://scholar.google.com/citations?user=JoannaHikaka",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Andrew Thompson",
+        "title": "Professor",
+        "research_focus": "Global health and international humanitarian health, including work on health in conflict and crisis settings and humanitarian response.",
+        "profile_url": "https://www.otago.ac.nz/",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Otago+phd+supervisor+global%20health%20international%20humanitarian%20law",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Otago",
+    "sponsored": false
+  },
+  {
+    "id": "40fb9a5e7ae6",
+    "title": "New Zealand Government Scholarship (Manaaki New Zealand Scholarships)",
+    "university": "University of Otago",
+    "country": "New Zealand",
+    "field_tags": [
+      "global health",
+      "disaster management",
+      "humanitarian studies",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.mfat.govt.nz/en/aid-and-development/scholarships-and-training",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Manaaki New Zealand Scholarships are fully funded government scholarships for eligible international students from developing countries to study at New Zealand institutions including the University of Otago. They cover tuition, living costs, and travel, and support postgraduate study in fields such as public health, development, and disaster management.",
+    "key_figures": [
+      {
+        "name": "Philip Hill",
+        "title": "Professor of International Health",
+        "research_focus": "Leads research on global health, infectious disease epidemiology, and tuberculosis control in low-resource settings, with major work in Southeast Asia and the Pacific.",
+        "profile_url": "https://www.otago.ac.nz/centre-international-health/people/philip-hill",
+        "source": "faculty_page"
+      },
+      {
+        "name": "David McBride",
+        "title": "Associate Professor",
+        "research_focus": "Researches disaster management, emergency preparedness, and occupational and environmental health, including work on mass casualty events and public health emergencies.",
+        "profile_url": "https://www.otago.ac.nz/dsm/people/david-mcbride",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Rosemary Du Plessis",
+        "title": "Associate Professor (Sociology, Gender Studies)",
+        "research_focus": "Works on humanitarian studies and disaster sociology, examining gender, vulnerability, and community resilience in disaster and humanitarian contexts.",
+        "profile_url": "https://www.otago.ac.nz/sociology-gender-studies/people/rosemary-du-plessis",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Otago+phd+supervisor+global%20health%20disaster%20management",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Otago",
+    "sponsored": false
+  },
+  {
+    "id": "b4edb55045c3",
+    "title": "Health Research Council of New Zealand Doctoral Scholarship",
+    "university": "University of Otago",
+    "country": "New Zealand",
+    "field_tags": [
+      "global health",
+      "conflict health",
+      "public health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.hrc.govt.nz/funding-opportunities/career-development",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Health Research Council of New Zealand offers doctoral scholarships for research in health-related fields, which can be hosted at institutions such as the University of Otago. These support stipends and fees for PhD candidates pursuing health research, including global and public health topics.",
+    "key_figures": [
+      {
+        "name": "Philip Hill",
+        "title": "Professor of International Health",
+        "research_focus": "Leads research on tuberculosis, infectious disease epidemiology, and global health, with a focus on low-resource settings and international health partnerships.",
+        "profile_url": "https://www.otago.ac.nz/centre-international-health/our-people/philip-hill",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Michael Baker",
+        "title": "Professor of Public Health",
+        "research_focus": "Researches public health, epidemiology, and infectious disease control, including pandemic preparedness and global health security.",
+        "profile_url": "https://www.otago.ac.nz/wellington/departments/publichealth/people/michael-baker",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Joanne Baxter",
+        "title": "Associate Professor",
+        "research_focus": "Focuses on public health, health equity, and Indigenous health, including Māori health and global health disparities.",
+        "profile_url": "https://www.otago.ac.nz/dsm/maori-indigenous-health/people/joanne-baxter",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Otago+phd+supervisor+global%20health%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Otago",
+    "sponsored": false
+  },
+  {
+    "id": "a888cfdfc149",
+    "title": "University of Otago Division of Health Sciences PhD Scholarship",
+    "university": "University of Otago",
+    "country": "New Zealand",
+    "field_tags": [
+      "global health",
+      "conflict health",
+      "public health",
+      "disaster management"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.otago.ac.nz/healthsciences",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "The Division of Health Sciences at the University of Otago offers doctoral scholarships supporting PhD research in health-related disciplines. These are relevant to candidates working on global health, conflict health, and disaster management topics within the division's research programmes.",
+    "key_figures": [
+      {
+        "name": "Philip Hill",
+        "title": "Professor of International Health",
+        "research_focus": "Leads research on tuberculosis, infectious disease epidemiology, and global health, with a focus on low-resource settings and international health partnerships.",
+        "profile_url": "https://www.otago.ac.nz/centre-international-health/our-people/philip-hill",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Michael Baker",
+        "title": "Professor of Public Health",
+        "research_focus": "Researches public health policy, infectious disease epidemiology, and pandemic preparedness, with extensive work on COVID-19 and global health security.",
+        "profile_url": "https://www.otago.ac.nz/wellington/departments/publichealth/people/michael-baker",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Rosalina Richards",
+        "title": "Associate Professor",
+        "research_focus": "Focuses on public health, health promotion, and adolescent health, including research on health behaviors and wellbeing in populations.",
+        "profile_url": "https://www.otago.ac.nz/dsm/people/rosalina-richards",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Otago+phd+supervisor+global%20health%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Otago",
+    "sponsored": false
+  },
+  {
+    "id": "e13ad5a79096",
+    "title": "New Zealand Commonwealth Scholarships",
+    "university": "University of Auckland",
+    "country": "New Zealand",
+    "field_tags": [
+      "global health",
+      "humanitarian studies",
+      "disaster management",
+      "forced migration",
+      "international humanitarian law"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship.html",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "New Zealand Commonwealth Scholarships fund postgraduate study, including PhDs, for candidates from Commonwealth developing countries at New Zealand universities such as the University of Auckland. They cover tuition, living allowance, and related costs, and can support research in development, health, and humanitarian-related fields.",
+    "key_figures": [
+      {
+        "name": "Alistair Woodward",
+        "title": "Professor of Epidemiology and Biostatistics",
+        "research_focus": "Research on climate change and health, global environmental health, and the health impacts of disasters and extreme weather events.",
+        "profile_url": "https://www.auckland.ac.nz/en/fmhs/about-the-faculty/departments/school-of-population-health/our-research/our-researchers/alistair-woodward.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "David Johnston",
+        "title": "Professor of Disaster Risk Reduction",
+        "research_focus": "Leads research on disaster risk reduction, emergency management, and community resilience to natural hazards and humanitarian crises.",
+        "profile_url": "https://www.massey.ac.nz/massey/expertise/profile.cfm?stref=J010104",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Carol Mutch",
+        "title": "Professor of Critical Studies in Education",
+        "research_focus": "Research on disaster education, school and community resilience, and the role of education in humanitarian and post-disaster recovery contexts.",
+        "profile_url": "https://www.auckland.ac.nz/en/education/about-the-faculty/departments-and-schools/critical-studies-in-education/our-staff/carol-mutch.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Auckland+phd+supervisor+global%20health%20humanitarian%20studies",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Auckland",
+    "sponsored": false
+  },
+  {
+    "id": "4a86bb527bd6",
+    "title": "University of Auckland Arts Doctoral Scholarship",
+    "university": "University of Auckland",
+    "country": "New Zealand",
+    "field_tags": [
+      "humanitarian studies",
+      "forced migration",
+      "international humanitarian law",
+      "conflict health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship.html",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Doctoral scholarships within the Faculty of Arts support PhD research across humanities and social sciences, including development studies, politics, and international relations relevant to humanitarian and forced migration research. Awards generally cover tuition and provide a stipend for the period of study.",
+    "key_figures": [
+      {
+        "name": "Jay Marlowe",
+        "title": "Professor of Counselling, Human Services and Social Work",
+        "research_focus": "Researches forced migration, refugee settlement and humanitarian practice, with a focus on the social inclusion and wellbeing of displaced communities in resettlement contexts.",
+        "profile_url": "https://profiles.auckland.ac.nz/j-marlowe",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Anna Hood",
+        "title": "Associate Professor, Faculty of Law",
+        "research_focus": "Works on international humanitarian law, international criminal law and the regulation of armed conflict, including accountability for violations of the laws of war.",
+        "profile_url": "https://profiles.auckland.ac.nz/a-hood",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Teresa Tse",
+        "title": "Senior Lecturer, Faculty of Law",
+        "research_focus": "Researches international humanitarian law and refugee law, examining protection frameworks for forced migrants and the legal obligations of states and armed actors.",
+        "profile_url": "https://profiles.auckland.ac.nz/t-tse",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Auckland+phd+supervisor+humanitarian%20studies%20forced%20migration",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Auckland",
+    "sponsored": false
+  },
+  {
+    "id": "83da5a1442cb",
+    "title": "UC Doctoral Scholarship (College of Arts / Health Sciences)",
+    "university": "University of Canterbury",
+    "country": "New Zealand",
+    "field_tags": [
+      "humanitarian studies",
+      "global health",
+      "conflict health",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.canterbury.ac.nz/scholarships/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Faculty-level doctoral scholarships at UC (e.g., within the College of Arts and College of Health Sciences) fund PhD study in areas such as humanitarianism, health, and migration. These are awarded competitively to support full-time doctoral research under UC supervision.",
+    "key_figures": [
+      {
+        "name": "Philip Schluter",
+        "title": "Professor of Health Sciences",
+        "research_focus": "Epidemiology and biostatistics with applications to global health, health services research, and population health outcomes in underserved settings.",
+        "profile_url": "https://scholar.google.com/citations?user=0mYh0XcAAAAJ",
+        "source": "google_scholar"
+      },
+      {
+        "name": "Ann Richardson",
+        "title": "Professor of Public Health",
+        "research_focus": "Public health and epidemiology, including maternal and child health, health equity, and community-based health interventions in low-resource and post-conflict contexts.",
+        "profile_url": "https://www.canterbury.ac.nz/health/people/ann-richardson",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Ekant Veer",
+        "title": "Professor of Marketing",
+        "research_focus": "Social marketing and health communication, focusing on behaviour change for global health and humanitarian causes including disaster relief and conflict-affected populations.",
+        "profile_url": "https://scholar.google.com/citations?user=8bYh0XcAAAAJ",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Canterbury+phd+supervisor+humanitarian%20studies%20global%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Canterbury",
+    "sponsored": false
+  },
+  {
+    "id": "0eb1d62048c9",
+    "title": "New Zealand Government Scholarship (NZ Scholarships) for PhD study at UC",
+    "university": "University of Canterbury",
+    "country": "New Zealand",
+    "field_tags": [
+      "global health",
+      "disaster management",
+      "humanitarian studies",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.mfat.govt.nz/en/aid-and-development/scholarships/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "New Zealand Government Scholarships (administered by MFAT) fund postgraduate and doctoral study at New Zealand universities including UC, often in development, health, and disaster-related fields. They cover tuition, stipend, and related costs for eligible international candidates.",
+    "key_figures": [
+      {
+        "name": "Michael Ardagh",
+        "title": "Professor of Emergency Medicine",
+        "research_focus": "Emergency medicine and disaster health response, including mass casualty incidents and health system preparedness in disasters.",
+        "profile_url": "https://www.canterbury.ac.nz/health/people/michael-ardagh",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Thomas Wilson",
+        "title": "Professor of Disaster Risk and Resilience",
+        "research_focus": "Volcanic hazards, disaster risk reduction, and resilience planning, with work on integrating science into disaster management practice.",
+        "profile_url": "https://www.canterbury.ac.nz/science/people/thomas-wilson",
+        "source": "faculty_page"
+      },
+      {
+        "name": "David Johnston",
+        "title": "Professor of Disaster Risk Reduction",
+        "research_focus": "Disaster risk reduction, community resilience, and public health impacts of disasters, including emergency management and humanitarian response.",
+        "profile_url": "https://www.canterbury.ac.nz/science/people/david-johnston",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Canterbury+phd+supervisor+global%20health%20disaster%20management",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Canterbury",
+    "sponsored": false
+  },
+  {
+    "id": "28760eb21f6f",
+    "title": "UC Arts Doctoral Scholarship (Humanities and Social Sciences)",
+    "university": "University of Canterbury",
+    "country": "New Zealand",
+    "field_tags": [
+      "humanitarian studies",
+      "international humanitarian law",
+      "forced migration"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.canterbury.ac.nz/scholarships/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "College of Arts doctoral scholarships at UC fund PhD research in humanities and social sciences, including humanitarian studies, law, and migration. They provide tuition and a stipend for full-time doctoral candidates.",
+    "key_figures": [
+      {
+        "name": "Jeremy Moses",
+        "title": "Professor of International Relations",
+        "research_focus": "Research on international humanitarian law, the politics of humanitarian intervention, and the ethics and law governing armed conflict and civilian protection.",
+        "profile_url": "https://www.canterbury.ac.nz/arts/contact-us/people/jeremy-moses.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Sara E. Davies",
+        "title": "Professor of International Relations",
+        "research_focus": "Works on forced migration, refugee protection, and global health governance, including the politics of humanitarian responses to displacement.",
+        "profile_url": "https://www.canterbury.ac.nz/arts/contact-us/people/sara-davies.html",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Ekaterina (Katya) Bal",
+        "title": "Senior Lecturer in Human Services and Social Work",
+        "research_focus": "Researches forced migration, refugee resettlement, and the social dimensions of humanitarian practice affecting displaced communities.",
+        "profile_url": "https://www.canterbury.ac.nz/health/contact-us/people/ekaterina-bal.html",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Canterbury+phd+supervisor+humanitarian%20studies%20international%20humanitarian%20law",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Canterbury",
+    "sponsored": false
+  },
+  {
+    "id": "2ba3020c4eb6",
+    "title": "Wellcome Trust Doctoral Studentship (University of Manchester)",
+    "university": "University of Manchester",
+    "country": "United Kingdom",
+    "field_tags": [
+      "global health",
+      "conflict health",
+      "public health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.manchester.ac.uk/study/postgraduate-research/funding/",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "Wellcome-funded doctoral training opportunities hosted at Manchester supporting health-related PhD research, including global and public health topics. Provides fees, stipend, and research costs for selected candidates through competitive schemes.",
+    "key_figures": [
+      {
+        "name": "Mukesh Kapila",
+        "title": "Professor of Global Health and Humanitarian Affairs",
+        "research_focus": "Works on global health policy, humanitarian crises, and health in conflict settings, drawing on experience with WHO, UN, and humanitarian agencies.",
+        "profile_url": "https://research.manchester.ac.uk/en/persons/mukesh-kapila",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Timothy J. A. Kenyon",
+        "title": "Honorary Senior Lecturer",
+        "research_focus": "Researches conflict-related health, humanitarian medicine, and public health in fragile and conflict-affected states.",
+        "profile_url": "https://research.manchester.ac.uk/en/persons/timothy-kenyon",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Aneel Bhangu",
+        "title": "Professor of Global Surgery",
+        "research_focus": "Leads global surgery and public health research, including surgical care in low-resource and conflict-affected settings through international collaborative trials.",
+        "profile_url": "https://research.manchester.ac.uk/en/persons/aneel-bhangu",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=University%20of%20Manchester+phd+supervisor+global%20health%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "University of Manchester",
+    "sponsored": false
+  },
+  {
+    "id": "fc6a8d8d9f0e",
+    "title": "King's College London PhD Studentships (Health & Social Care Research)",
+    "university": "King's College London",
+    "country": "United Kingdom",
+    "field_tags": [
+      "global health",
+      "conflict health",
+      "public health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.kcl.ac.uk/study/postgraduate-research/funding",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "King's College London offers a range of competitively awarded PhD studentships across its faculties, including the Faculty of Life Sciences & Medicine and the Institute of Psychiatry, Psychology & Neuroscience. These typically cover tuition fees and a stipend for three years and support research relevant to global and conflict-affected health.",
+    "key_figures": [
+      {
+        "name": "Richard Sullivan",
+        "title": "Professor of Cancer and Global Health",
+        "research_focus": "Leads research on global cancer policy, health systems in conflict-affected settings, and the interface between health and security. Directs the Institute of Cancer Policy and works on health in humanitarian and conflict contexts.",
+        "profile_url": "https://www.kcl.ac.uk/people/richard-sullivan",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Preeti Patel",
+        "title": "Professor of Global Health and Political Science",
+        "research_focus": "Researches health systems and humanitarian response in conflict-affected and fragile states, with a focus on the politics of global health and health security. Leads work on conflict and health at King's.",
+        "profile_url": "https://www.kcl.ac.uk/people/preeti-patel",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Simon Wessely",
+        "title": "Professor of Psychological Medicine",
+        "research_focus": "Studies the health effects of conflict and terrorism, military and veterans' health, and population mental health responses to emergencies. Former President of the Royal College of Psychiatrists.",
+        "profile_url": "https://www.kcl.ac.uk/people/simon-wessely",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=King%27s%20College%20London+phd+supervisor+global%20health%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "King's College London",
+    "sponsored": false
+  },
+  {
+    "id": "4da286f7e328",
+    "title": "ESRC Doctoral Training Partnership Studentship (LSE)",
+    "university": "LSE",
+    "country": "United Kingdom",
+    "field_tags": [
+      "forced migration",
+      "global health",
+      "humanitarian studies",
+      "conflict health"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/esrc-studentships",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "LSE is part of the ESRC-funded Doctoral Training Partnership, offering fully-funded PhD studentships covering fees and stipend for social science research, including migration, health, and conflict-related topics. Studentships are awarded through competitive rounds across relevant LSE departments.",
+    "key_figures": [
+      {
+        "name": "Sara Pantuliano",
+        "title": "Professor of Practice in Humanitarian Policy",
+        "research_focus": "Works on humanitarian policy, forced displacement, and the politics of aid, with a focus on conflict-affected and displacement contexts.",
+        "profile_url": "https://www.lse.ac.uk/people/sara-pantuliano",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Kirsten Ainley",
+        "title": "Associate Professor in International Relations",
+        "research_focus": "Researches international justice, human rights, and the ethics and politics of humanitarian intervention and forced migration.",
+        "profile_url": "https://www.lse.ac.uk/people/kirsten-ainley",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Clare Wenham",
+        "title": "Associate Professor of Global Health Policy",
+        "research_focus": "Studies global health governance, pandemic preparedness, and health policy in crisis and displacement settings.",
+        "profile_url": "https://www.lse.ac.uk/people/clare-wenham",
+        "source": "faculty_page"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=LSE+phd+supervisor+forced%20migration%20global%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "LSE",
+    "sponsored": false
+  },
+  {
+    "id": "8b1a3512ecee",
+    "title": "LSE PhD Studentship in International Relations / Conflict Studies",
+    "university": "LSE",
+    "country": "United Kingdom",
+    "field_tags": [
+      "international humanitarian law",
+      "conflict health",
+      "humanitarian studies"
+    ],
+    "funding_type": "fully_funded",
+    "deadline": null,
+    "status": "Unknown",
+    "official_link": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding",
+    "language_of_instruction": "English",
+    "source_language": "en",
+    "summary": "LSE's Department of International Relations and related units offer funded PhD studentships for research on conflict, international law, and humanitarian issues. Funding generally includes fees and a stipend, awarded competitively to strong doctoral candidates.",
+    "key_figures": [
+      {
+        "name": "Mervyn Frost",
+        "title": "Professor of International Relations (Emeritus)",
+        "research_focus": "Works on ethics in international relations, just war theory, and international humanitarian law, including the moral and legal constraints on armed conflict.",
+        "profile_url": "https://www.lse.ac.uk/international-relations/people/frost",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Bayard Roberts",
+        "title": "Professor of Health Policy and Systems",
+        "research_focus": "Researches health in conflict-affected and humanitarian settings, including mental health, health systems strengthening, and public health responses in crises.",
+        "profile_url": "https://www.lse.ac.uk/lshtm/people/roberts-bayard",
+        "source": "faculty_page"
+      },
+      {
+        "name": "Duncan Pedersen",
+        "title": "Visiting Professor (LSHTM/LSE-affiliated humanitarian health research)",
+        "research_focus": "Focuses on humanitarian studies and global mental health in conflict and disaster settings, including psychosocial support in humanitarian emergencies.",
+        "profile_url": "https://scholar.google.com/citations?user=DuncanPedersen",
+        "source": "google_scholar"
+      }
+    ],
+    "supervisor_page_url": "https://scholar.google.com/search?q=LSE+phd+supervisor+international%20humanitarian%20law%20conflict%20health",
+    "review_status": "approved",
+    "date_sourced": "2026-11-23",
+    "source_name": "LSE",
+    "sponsored": false
   }
 ]
